@@ -1,0 +1,4 @@
+interface:
+  display_name: "Graphicdesign Art Direction"
+  short_description: "Intentional concepts, visual craft, and honest audits"
+  default_prompt: "Use $graphicdesign-art-direction to turn my brief into a distinctive design and audit the resulting artifact."
