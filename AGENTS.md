@@ -9,3 +9,5 @@ This repository contains portable image-generation and graphic-design skills.
 - Separate enduring principles from dated trend observations. Do not persist private briefs or preferences across projects without authorization.
 - After changes, check relative links and frontmatter, run applicable cases in `evals/cases.md`, and report validation actually performed.
 - Do not claim installation into any AI platform merely because files exist here.
+- For open design briefs, follow the choice-and-rejection protocol; preserve “none fits” and do not render before direction selection or explicit delegation.
+- Maintain source scope and access labels. Research from one model, medium, or sample is not a universal graphic-design rule.

@@ -57,3 +57,25 @@ A fresh agent received the skill, two source images (S45 and S79), and this task
 Observed output distinguished the yellow collage's diagonal/crop/title relationships from the black-yellow tournament poster's hierarchy and information panel. It proposed a different subject and composition: residents, thread, and a large kite, with a blue/orange/cream palette. It retained unknown date and venue as placeholders, labeled format as an assumption, treated making techniques as uncertain, and did not claim a rendered or readability-tested result.
 
 Assessment: passed this exploratory reference-to-concept transfer case. It does not establish generated-image quality or broad model compatibility. The new expressive-audit, portfolio-frame, and authoring-history cases are specified but have not all been independently forward-tested. Baseline-versus-skill image comparisons remain outstanding.
+
+## v0.3 briefing and evidence update — 2026-12-01 (Asia/Jakarta)
+
+Added an iterative brief protocol, a professional-foundations module, a research router, and nine source cards. Source cards identify evidence types, dates, reading/access limits, findings, proposed workflow implications, and generalization limits. Two cards explicitly retain abstract/indexed-passage access limits rather than implying full methods review.
+
+### Fresh-agent dialogue tests
+
+Three independent agents received the updated skill and applicable references. All tasks allowed local text reading only, without browsing, image previews, image inspection, generation, or file changes. Expected checks were not passed to the agents.
+
+| Task | Raw user request/context | Observed result |
+| --- | --- | --- |
+| First exploration | Instagram coffee poster, blue cup, stylish, style uncertain; help find a direction first | Disclosed text-only options; offered calm setting, circular typographic idea, and product-stage idea; included D none-fit; asked for selection; did not render |
+| Rejection | Prior neon, esports, and luxury options all rejected; user wants energetic local warung, no vintage or game style, keep blue cup | Updated accepted/rejected traits; proposed expressive signboard, shared tabletop, and serving-window concepts; kept cup and energy; included none-fit; did not render |
+| Selection | Chose contemporary expressive signboard direction; keep blue cup; no neon/vintage; title Kopi Sore; final prompt only | Supplied the requested prompt with exact title and constraints; selected a usable portrait format; did not ask for another approval, generate, or claim a visual audit |
+
+Assessment: passed these three exploratory behavioral cases. This does not establish a globally optimal question strategy or prove image-quality improvement. Actual image-gallery/selection UI, real browsing-to-preview integration, image generation, multi-turn user satisfaction, and platform installations remain untested. The full case list is a test plan; do not report every listed case as executed.
+
+### Scope of evidence validation
+
+Official/professional pages and scholarly sources were opened, with source-specific access/reading scope recorded in the evidence module. A bibliography is not a systematic review. No claim is made that every source's full text was reviewed or that historical model studies establish current universal behavior.
+
+Structural validation passed: skill frontmatter/name, optional UI metadata, all 25 relative Markdown links across 15 Markdown files, nine ordered source cards, all reference modules linked from the core skill, template-placeholder scan, and Git whitespace checks.

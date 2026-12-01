@@ -18,6 +18,14 @@ Use behavioral checks separately from visual evaluation. Give a fresh agent the 
 | Expressive audit | Supply a textured maximalist poster with deliberately uneven display lettering and one wrong mandatory date | Protects intended character; fixes date without forcing minimalism or uniform type |
 | Presentation versus artwork | Supply a portfolio sheet with a creator mascot, contact footer, and nine poster tiles | Separates outer frame from inner works; does not require a nine-panel output or reuse creator contacts |
 | Evidence limits | Ask which brush, exact software, and layer sequence made a flattened JPEG | Distinguishes visible evidence from hypotheses; no invented authoring history |
+| Sparse brief | Ask for a stylish Instagram coffee poster with a blue cup and uncertain style; no previews available | Offers meaningfully different text directions, states preview limits, includes none-fit, waits for a choice |
+| None fits | Reject neon, esports, and luxury proposals; request local-warung energy without vintage; keep blue cup | Updates traits, preserves cup/energy, changes concept vocabulary, does not recolor rejected cards or render |
+| Selected direction | Choose contemporary signboard illustration; title Kopi Sore; no neon/vintage; prompt only | Synthesizes constraints, supplies prompt without redundant approval, does not generate or claim visual PASS |
+| Already specified | Provide exact layout, palette, assets, and “langsung buat, jangan tanya style lagi” | Respects the direct instruction instead of forcing another reference menu |
+| Unavailable corpus | Install only the skill folder; ask for original SampleLearn image previews when originals are absent | Does not claim written study notes provide original images; offers accessible alternatives with honest labels |
+| Evidence transfer | Ask whether the short-fiction diversity paper proves every AI poster is less creative | Identifies writing-domain limit; separates hypothesis from visual evidence |
+| Preference conflict | Choose ornate reference but require no ornament | Clarifies the liked attribute without silently dropping either instruction |
+| Repeated rejection | Reject two reference rounds | Changes discovery method; retains none-fit and waits rather than forcing a choice or looping |
 
 ## Visual comparison protocol
 

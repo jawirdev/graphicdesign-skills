@@ -8,6 +8,7 @@ Use only relevant fields. Keep detailed records available for audit; show a brie
 - Medium, dimensions/aspect, format, and editability.
 - Fixed copy, assets, palette, references, prohibitions.
 - Open choices, assumptions, missing essentials.
+- Brief version, selected/delegated direction, accepted traits, rejected traits with reasons, and unresolved material questions. Preserve literal preference evidence separately from interpretation.
 - Available research, generation, inspection, layout, export tools.
 
 ## Concept card
@@ -17,6 +18,7 @@ Use only relevant fields. Keep detailed records available for audit; show a brie
 - Distinctive choice and its meaning.
 - Main risk and mitigation.
 - Trend evidence when relevant, or unverified status.
+- Reference availability and type: actual viewable reference, inspected external example, original authorized exploratory sketch, or text-only direction. Include a genuine none-fit response in an exploratory menu.
 
 ## Render or construction brief
 

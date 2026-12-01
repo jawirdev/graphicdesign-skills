@@ -2,17 +2,19 @@
 
 Skills untuk membantu AI membuat gambar dan desain grafis dengan konsep yang punya alasan, keputusan visual yang sesuai brief, serta hasil yang diperiksa sebelum diserahkan.
 
-Versi v0.2: **Graphicdesign Art Direction**, untuk desainer yang membutuhkan ide segar, eksplorasi visual, atau perbaikan hasil generatif yang terasa generik dan kaku. Pembaruan ini menambahkan metode belajar dari referensi visual dan audit yang menjaga karakter desain.
+Versi v0.3: **Graphicdesign Art Direction**, untuk desainer yang membutuhkan ide segar, eksplorasi visual, atau perbaikan hasil generatif yang terasa generik dan kaku. Pembaruan ini menambahkan pengerucutan brief melalui pilihan referensi dan feedback, serta dasar profesional dan penelitian dengan batas penerapan yang jelas.
 
 ## Cara kerja
 
-1. Baca brief, audiens, pesan, dan batasan produksi.
-2. Cari referensi terkini ketika relevan; bedakan tren yang terbukti dari dugaan.
-3. Kembangkan konsep yang berbeda secara gagasan, lalu pilih dengan alasan.
-4. Tentukan komposisi, tipografi, warna, gambar, dan detail secara sengaja.
-5. Gunakan alat gambar atau desain yang tersedia.
-6. Periksa artefak pada ukuran pemakaian, tampilan kecil, dan detail; revisi cacat yang ditemukan.
+1. Baca brief dan elemen yang diberikan; tanyakan hanya informasi yang mengubah arah.
+2. Untuk brief terbuka, sajikan beberapa arah di chat dan opsi **“Tidak ada yang cocok.”** Tampilkan referensi visual yang benar-benar tersedia; beri label jika hanya deskripsi.
+3. Catat bagian yang disukai dan ditolak; perbaiki pilihan sampai arah cukup jelas. Penolakan tidak dianggap persetujuan.
+4. Cari pengetahuan atau referensi tambahan sesuai kebutuhan. Koleksi contoh adalah pelengkap, bukan batas gaya.
+5. Setelah arah dipilih atau didelegasikan, rangkum brief dan buat desain tanpa meminta konfirmasi berulang.
+6. Audit hasil nyata terhadap brief dan kualitas visual; revisi cacat serta buka ulang arah jika masalahnya konsep.
 7. Serahkan hasil dengan status audit yang jujur.
+
+Brief yang sudah rinci atau instruksi “pilihkan, langsung buat” dapat langsung dikerjakan. Skill tidak memaksakan proses pemilihan kepada pengguna yang sudah menentukan arah.
 
 “Terasa manusia” berarti keputusan yang spesifik, koheren, peka terhadap konteks, dan punya sudut pandang. Tekstur atau ketidaksempurnaan bukan syarat wajib. Desain bersih dan simetris tetap bisa tepat.
 
@@ -40,10 +42,16 @@ Instruksi inti berbahasa Inggris untuk portabilitas; jawaban mengikuti bahasa pe
 | [Riset tren](skills/graphicdesign-art-direction/references/trend-research.md) | Kesegaran dan adaptasi referensi |
 | [Audit](skills/graphicdesign-art-direction/references/visual-audit.md) | Pemeriksaan artefak dan revisi |
 | [Format kerja](skills/graphicdesign-art-direction/references/work-records.md) | Brief, arahan render, dan catatan audit |
+| [Dialog brief](skills/graphicdesign-art-direction/references/briefing-dialogue.md) | Pilihan di chat, penolakan, preferensi, dan kesiapan generate |
 | [Belajar dari referensi](skills/graphicdesign-art-direction/references/reference-learning.md) | Membaca ide, layout, lettering, garis, dan material tanpa menyalin |
+| [Dasar profesional](skills/graphicdesign-art-direction/references/professional-foundations.md) | Komunikasi, persepsi, tipografi, warna, dan produksi |
+| [Basis bukti](skills/graphicdesign-art-direction/references/evidence-base.md) | Sembilan sumber terpilih beserta akses, temuan, penerapan, dan batasnya |
+| [Riset dan pengetahuan](skills/graphicdesign-art-direction/references/knowledge-research.md) | Memilih modul, memeriksa sumber, dan menyintesis pengetahuan sesuai brief |
 | [Studi SampleLearn 01](studies/samplelearn-01.md) | Pengamatan 87 gambar, pembacaan individual 16 contoh, dan pelajaran untuk skill |
 | [Evaluasi](evals/cases.md) | Kasus uji dan protokol pembandingan |
 
 Studi SampleLearn mengajarkan hubungan antarbagian, bukan satu gaya wajib: komposisi menyesuaikan aset; lettering bisa menjadi gambar; setiap jenis garis punya fungsi; kepadatan perlu jenjang; keputusan ekspresif tidak otomatis dibetulkan menjadi seragam. Bukti visual dipisahkan dari dugaan niat dan proses pembuat. Gambar sumber tidak disalin ke repository publik. Studi ini bukan benchmark kualitas generasi gambar atau bukti tren terkini.
 
 Pengembangan berikutnya mengikuti bukti penggunaan nyata: perbaiki aturan ketika ditemukan kegagalan, simpan prinsip yang berguna, dan perbarui referensi tren secara terpisah.
+
+Pengetahuan disusun modular dan dipanggil sesuai tugas. Pedoman Design Council, W3C, IBM, dan Adobe dipisahkan dari kajian persepsi serta penelitian kreativitas manusia–AI. Sumber yang baru terbaca abstrak atau cuplikannya ditandai. Ini fondasi yang dapat diperluas, bukan klaim telah menguasai semua desain grafis atau melatih ulang model.
