@@ -1,0 +1,56 @@
+{
+  "method": "Balanced seeded shuffle fixed before response review; advisory masking, not secure blinding",
+  "label_assignment_seed": 20261201,
+  "mapping": [
+    {
+      "id": "B01",
+      "X": "skill",
+      "Y": "baseline"
+    },
+    {
+      "id": "B02",
+      "X": "baseline",
+      "Y": "skill"
+    },
+    {
+      "id": "B03",
+      "X": "skill",
+      "Y": "baseline"
+    },
+    {
+      "id": "B04",
+      "X": "skill",
+      "Y": "baseline"
+    },
+    {
+      "id": "B05",
+      "X": "baseline",
+      "Y": "skill"
+    },
+    {
+      "id": "B06",
+      "X": "baseline",
+      "Y": "skill"
+    },
+    {
+      "id": "B07",
+      "X": "baseline",
+      "Y": "skill"
+    },
+    {
+      "id": "B08",
+      "X": "skill",
+      "Y": "baseline"
+    },
+    {
+      "id": "B09",
+      "X": "baseline",
+      "Y": "skill"
+    },
+    {
+      "id": "B10",
+      "X": "skill",
+      "Y": "baseline"
+    }
+  ]
+}

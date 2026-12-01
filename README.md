@@ -20,7 +20,7 @@ Brief yang sudah rinci atau instruksi “pilihkan, langsung buat” dapat langsu
 
 ## Pakai di agent atau model lain
 
-Baca [instruksi inti](skills/graphicdesign-art-direction/SKILL.md) beserta referensi yang dirujuk. Untuk platform yang mendukung skill berbasis folder, salin seluruh folder `skills/graphicdesign-art-direction` ke lokasi skill yang ditentukan platform itu. Untuk chat biasa, lampirkan instruksi inti dan referensi yang dibutuhkan, lalu berikan brief. Tautan GitHub tidak otomatis dibaca oleh model.
+Baca [instruksi inti](skills/graphicdesign-art-direction/SKILL.md) beserta referensi yang dirujuk. Jika Anda pemilik materi atau memiliki izin yang sesuai, untuk platform yang mendukung skill berbasis folder salin seluruh folder `skills/graphicdesign-art-direction` ke lokasi skill yang ditentukan platform itu. Untuk chat biasa, lampirkan instruksi inti dan referensi yang dibutuhkan, lalu berikan brief. Tautan GitHub tidak otomatis dibaca oleh model.
 
 Instruksi inti berbahasa Inggris untuk portabilitas; jawaban mengikuti bahasa pengguna. `agents/openai.yaml` hanya metadata opsional untuk host yang mendukungnya. Tidak ada ketergantungan wajib pada satu penyedia model.
 

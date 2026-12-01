@@ -46,6 +46,6 @@ Evaluate message, craft, fit, and distinctive decisions separately from claimed 
 
 ## Extend responsibly
 
-Use new evidence to revise a specific claim or workflow, with a source record and a test where practical. Keep raw client work out of public examples. Persist preferences or update the skill only when authorized; normal use does not grant permission to rewrite the repository. This project authorizes the current skill improvement, not autonomous future data collection.
+Use new evidence to revise a specific claim or workflow, with a source record and a test where practical. Keep raw client work out of public examples. Persist preferences or update the skill only when authorized; normal use does not grant permission to rewrite the repository. Do not treat a past authoring session as authorization in a new task.
 
 Treat knowledge expansion as modular and revisable. Areas such as multilingual typography, packaging, wayfinding, motion, color management, and illustration anatomy need their own evidence when a task reaches them. Do not mark an unresearched topic as mastered. Do not claim model retraining, unlimited context, automatic internet access, or permanent learning from an ordinary conversation.

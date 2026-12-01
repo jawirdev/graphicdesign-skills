@@ -56,7 +56,7 @@ Specify reading order, composition and crop, type roles and exact copy, palette 
 
 Apply ATM: observe the problem-solving mechanism, adapt the general principle, and transform it into a new concept and expression. Do not treat renamed, recolored, relettered, or multi-source copying as original. Check the planned concept/structure and asset-use basis before generation. Structural dependence on a reference requires a new foundation. Unknown asset permission requires avoiding reuse or obtaining the needed basis, not assuming public access means permission.
 
-Keep observation, interpretation, design-ethics assessment, and legal clearance distinct. Never remove a watermark or attribution to disguise provenance, imitate another brand's identity, certify copyright safety, or use a percentage-change rule.
+Authorized work within the user's own or licensed brand system may reproduce required identity; label that as authorized brand work, not a newly independent identity. Keep observation, interpretation, design-ethics assessment, and legal clearance distinct. Never remove a watermark or attribution to disguise provenance, misleadingly clone another brand's identity, certify copyright safety, or use a percentage-change rule.
 
 ## 5. Execute with the appropriate tools
 

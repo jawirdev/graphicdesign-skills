@@ -1,4 +1,4 @@
-// Pure, dependency-free validators. Input: a path-to-UTF-8-content map or recorded text run.
+// Pure, dependency-free validators. Input: path-to-UTF-8-content map or retained text run.
 export function validateRepository(files){
   const errors=[], warnings=[];
   const corePath="skills/graphicdesign-art-direction/SKILL.md";
@@ -51,6 +51,31 @@ export function validateRun(run,cases){
   if(run.mode!=="text-only")errors.push("This record validator expects text-only mode");
   if(!run.setup?.limitations?.length)errors.push("Setup limitations missing");
   if(!run.setup?.skill_context_revision)errors.push("Skill context revision missing");
+  if(!Number.isInteger(run.setup?.response_budget_words_per_case)||run.setup.response_budget_words_per_case<1)errors.push("Response budget missing");
+  const controls=run.setup?.condition_controls;
+  if(!controls?.baseline||!controls?.skill)errors.push("Comparable-condition controls missing");
+  else{
+    if(JSON.stringify(controls.baseline)!==JSON.stringify(controls.skill))errors.push("Condition controls differ; document and redesign comparison");
+    for(const condition of ["baseline","skill"]){
+      const c=controls[condition];
+      if(!c.requested_model_configuration||!c.tools||!Array.isArray(c.case_order)||c.case_order.join()!==cases.map(x=>x.id).join()||c.response_budget_words_per_case!==run.setup.response_budget_words_per_case)errors.push("Incomplete condition controls: "+condition);
+    }
+  }
+  if(!Array.isArray(run.prompts)||run.prompts.length!==cases.length||cases.some(c=>!run.prompts.some(p=>p.id===c.id&&p.prompt===c.prompt)))errors.push("Retained raw prompts do not match cases");
+  if(!run.label_assignment?.method||!Array.isArray(run.label_assignment.mapping)||run.label_assignment.mapping.length!==cases.length||cases.some(c=>{const a=run.label_assignment.mapping.find(a=>a.id===c.id);return !a||!["baseline","skill"].includes(a.X)||!["baseline","skill"].includes(a.Y)||a.X===a.Y;}))errors.push("Invalid anonymization assignment");
+  if(!run.review||!["pending","completed"].includes(run.review.status))errors.push("Review status missing");
+  else if(run.review.status==="completed"){
+    if(!["AI","human"].includes(run.review.reviewer_kind)||!run.review.independence_scope)errors.push("Reviewer identity/scope missing");
+    const rows=run.review.ratings||[];
+    if(rows.length!==cases.length||new Set(rows.map(x=>x.id)).size!==cases.length||cases.some(c=>!rows.some(r=>r.id===c.id)))errors.push("Incomplete ratings");
+    for(const row of rows){
+      for(const label of ["X","Y"]){
+        const item=row[label];
+        if(!item?.evidence||!item?.scores)errors.push("Rating evidence missing: "+row.id+"/"+label);
+        else for(const value of Object.values(item.scores))if(value!==null&&![0,1,2].includes(value))errors.push("Unanchored rating value: "+row.id+"/"+label);
+      }
+    }
+  }
   if(run.visual_quality!==null||run.actual_visual_similarity!==null)errors.push("Text-only run cannot claim visual metrics");
   const counts={};
   for(const condition of ["baseline","skill"]){
@@ -62,25 +87,32 @@ export function validateRun(run,cases){
       else if(row.response.trim().split(/\s+/).length>run.setup.response_budget_words_per_case)warnings.push("Response exceeds planned word budget: "+condition+"/"+row.id);
     }
   }
+  if(run.setup?.exact_model_identifier===null)warnings.push("Exact model identifier not exposed; requested configuration equality is not server-version verification");
   return {ok:errors.length===0,errors,warnings,counts};
 }
 
 export function runValidatorTests(files){
   const result=[];
+  const repositoryValidator=validateRepository;
   const test=(name,fn)=>{if(!fn())throw Error("Failed validator test: "+name);result.push({name,status:"PASS"});};
-  test("valid repository",()=>validateRepository(files).ok);
-  test("broken reference is rejected",()=>!validateRepository({...files,"README.md":files["README.md"]+"\n[broken](missing.md)\n"}).ok);
+  test("valid repository",()=>repositoryValidator(files).ok);
+  test("broken reference is rejected",()=>!repositoryValidator({...files,"README.md":files["README.md"]+"\n[broken](missing.md)\n"}).ok);
   const cp="skills/graphicdesign-art-direction/SKILL.md";
-  test("renamed main skill is rejected",()=>!validateRepository({...files,[cp]:files[cp].replace("name: graphicdesign-art-direction","name: renamed")}).ok);
-  test("unrouted module is rejected",()=>!validateRepository({...files,"skills/graphicdesign-art-direction/references/unrouted.md":"# Unrouted\n"}).ok);
+  test("renamed main skill is rejected",()=>!repositoryValidator({...files,[cp]:files[cp].replace("name: graphicdesign-art-direction","name: renamed")}).ok);
+  test("unrouted module is rejected",()=>!repositoryValidator({...files,"skills/graphicdesign-art-direction/references/unrouted.md":"# Unrouted\n"}).ok);
   const data=JSON.parse(files["evals/benchmark-cases.json"]);
-  test("duplicate cases are rejected",()=>!validateRepository({...files,"evals/benchmark-cases.json":JSON.stringify({...data,cases:[data.cases[0],...data.cases.slice(0,-1)]})}).ok);
+  test("duplicate cases are rejected",()=>!repositoryValidator({...files,"evals/benchmark-cases.json":JSON.stringify({...data,cases:[data.cases[0],...data.cases.slice(0,-1)]})}).ok);
   const rows=data.cases.map(c=>({id:c.id,response:"A short synthetic validator fixture."}));
-  const run={mode:"text-only",setup:{limitations:["Synthetic fixture, not model results"],skill_context_revision:"fixture",response_budget_words_per_case:160},outputs:{baseline:rows,skill:rows},visual_quality:null,actual_visual_similarity:null};
+  const controls={requested_model_configuration:"inherited",tools:{browsing:false,images:false,generation:false},case_order:data.cases.map(x=>x.id),response_budget_words_per_case:160};
+  const run={mode:"text-only",setup:{limitations:["Synthetic fixture, not model results"],skill_context_revision:"fixture",response_budget_words_per_case:160,condition_controls:{baseline:controls,skill:controls}},prompts:data.cases.map(({id,prompt})=>({id,prompt})),label_assignment:{method:"fixture",mapping:data.cases.map(c=>({id:c.id,X:"baseline",Y:"skill"}))},review:{status:"pending"},outputs:{baseline:rows,skill:rows},visual_quality:null,actual_visual_similarity:null};
   test("complete text record accepted",()=>validateRun(run,data.cases).ok);
   test("missing condition output rejected",()=>!validateRun({...run,outputs:{baseline:rows,skill:rows.slice(1)}},data.cases).ok);
   test("unearned visual score rejected",()=>!validateRun({...run,visual_quality:2},data.cases).ok);
   test("missing setup limitations rejected",()=>!validateRun({...run,setup:{...run.setup,limitations:[]}},data.cases).ok);
+  test("different condition controls rejected",()=>!validateRun({...run,setup:{...run.setup,condition_controls:{baseline:controls,skill:{...controls,response_budget_words_per_case:500}}}},data.cases).ok);
+  test("changed raw prompt rejected",()=>!validateRun({...run,prompts:[]},data.cases).ok);
+  test("missing label assignment rejected",()=>!validateRun({...run,label_assignment:null},data.cases).ok);
+  test("completed review without evidence rejected",()=>!validateRun({...run,review:{status:"completed",reviewer_kind:"AI",independence_scope:"fresh thread",ratings:[]}},data.cases).ok);
   const longRows=rows.map((x,i)=>i?x:{...x,response:Array(161).fill("word").join(" ")});
   test("over-budget answer is retained with warning",()=>validateRun({...run,outputs:{baseline:longRows,skill:rows}},data.cases).warnings.length===1);
   return result;
