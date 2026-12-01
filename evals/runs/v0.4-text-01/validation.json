@@ -1,0 +1,113 @@
+{
+  "runtime": "functions.exec V8; pure function bodies compiled from committed module source with export declarations removed for evaluation",
+  "date": "2026-12-01",
+  "timezone": "Asia/Jakarta",
+  "structural": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "Repository reuse license not selected; see RIGHTS.md"
+    ],
+    "stats": {
+      "files": 36,
+      "markdown": 23,
+      "links": 52,
+      "modules": 12,
+      "evidenceCards": 17,
+      "coreWords": 1168
+    }
+  },
+  "run_record": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "Exact model identifier not exposed; requested configuration equality is not server-version verification"
+    ],
+    "counts": {
+      "baseline": 10,
+      "skill": 10
+    }
+  },
+  "tests": [
+    {
+      "name": "valid repository",
+      "status": "PASS"
+    },
+    {
+      "name": "broken reference is rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "renamed main skill is rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "unrouted module is rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "duplicate cases are rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "complete text record accepted",
+      "status": "PASS"
+    },
+    {
+      "name": "missing condition output rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "unearned visual score rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "missing setup limitations rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "different condition controls rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "changed raw prompt rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "missing label assignment rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "completed review without evidence rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "over-budget answer is retained with warning",
+      "status": "PASS"
+    },
+    {
+      "name": "complete anchored review accepted",
+      "status": "PASS"
+    },
+    {
+      "name": "empty score objects rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "missing rubric dimension rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "independent case-order permutation accepted",
+      "status": "PASS"
+    }
+  ],
+  "not_run": [
+    "Local shell/Python",
+    "Node ES-module loader",
+    "CLI/CI",
+    "Image generation benchmark",
+    "Platform installation",
+    "Independent human designer review"
+  ]
+}

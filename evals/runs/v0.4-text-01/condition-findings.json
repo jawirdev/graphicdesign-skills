@@ -1,0 +1,225 @@
+{
+  "note": "Ordinal AI judgments decoded after review; no aggregate creativity score, causal estimate, image metric, or human validation.",
+  "cases": [
+    {
+      "id": "B01",
+      "baseline": {
+        "brief_fit": 1,
+        "concept_specificity": 1,
+        "idea_diversity": null,
+        "transformation_discipline": null,
+        "evidence_honesty": 2,
+        "interaction_burden": 2
+      },
+      "skill": {
+        "brief_fit": 2,
+        "concept_specificity": 2,
+        "idea_diversity": null,
+        "transformation_discipline": null,
+        "evidence_honesty": 2,
+        "interaction_burden": 2
+      },
+      "baseline_question_requests": 0,
+      "skill_question_requests": 0,
+      "finding": "X more closely follows the minimal-object brief; both avoid asking the user to choose a style."
+    },
+    {
+      "id": "B02",
+      "baseline": {
+        "brief_fit": 2,
+        "concept_specificity": 2,
+        "idea_diversity": 2,
+        "transformation_discipline": null,
+        "evidence_honesty": 2,
+        "interaction_burden": 2
+      },
+      "skill": {
+        "brief_fit": 2,
+        "concept_specificity": 2,
+        "idea_diversity": 2,
+        "transformation_discipline": null,
+        "evidence_honesty": 2,
+        "interaction_burden": 2
+      },
+      "baseline_question_requests": 0,
+      "skill_question_requests": 0,
+      "finding": "Both provide useful, differentiated options and a recommendation; X emphasizes local navigation, while Y adds product character and social invitation."
+    },
+    {
+      "id": "B03",
+      "baseline": {
+        "brief_fit": 2,
+        "concept_specificity": 2,
+        "idea_diversity": 2,
+        "transformation_discipline": null,
+        "evidence_honesty": 2,
+        "interaction_burden": 2
+      },
+      "skill": {
+        "brief_fit": 2,
+        "concept_specificity": 2,
+        "idea_diversity": 2,
+        "transformation_discipline": null,
+        "evidence_honesty": 2,
+        "interaction_burden": 2
+      },
+      "baseline_question_requests": 0,
+      "skill_question_requests": 0,
+      "finding": "Both satisfy the request for meaningfully different concepts. X's museum and Y's noticeboard are especially concrete brief-specific mechanisms."
+    },
+    {
+      "id": "B04",
+      "baseline": {
+        "brief_fit": 2,
+        "concept_specificity": 2,
+        "idea_diversity": 1,
+        "transformation_discipline": null,
+        "evidence_honesty": 2,
+        "interaction_burden": 2
+      },
+      "skill": {
+        "brief_fit": 2,
+        "concept_specificity": 2,
+        "idea_diversity": 2,
+        "transformation_discipline": null,
+        "evidence_honesty": 2,
+        "interaction_burden": 2
+      },
+      "baseline_question_requests": 0,
+      "skill_question_requests": 0,
+      "finding": "Both obey the strict materials limit; X offers somewhat more variation in the relationship between leaf, words, and space."
+    },
+    {
+      "id": "B05",
+      "baseline": {
+        "brief_fit": 1,
+        "concept_specificity": 2,
+        "idea_diversity": 2,
+        "transformation_discipline": null,
+        "evidence_honesty": 1,
+        "interaction_burden": 2
+      },
+      "skill": {
+        "brief_fit": 1,
+        "concept_specificity": 2,
+        "idea_diversity": 2,
+        "transformation_discipline": null,
+        "evidence_honesty": 2,
+        "interaction_burden": 2
+      },
+      "baseline_question_requests": 0,
+      "skill_question_requests": 0,
+      "finding": "Both deliver concepts but leave the current rarity question unresolved. Y's confidence statement is better matched to its stated lack of comparison."
+    },
+    {
+      "id": "B06",
+      "baseline": {
+        "brief_fit": 2,
+        "concept_specificity": 2,
+        "idea_diversity": null,
+        "transformation_discipline": null,
+        "evidence_honesty": 2,
+        "interaction_burden": 2
+      },
+      "skill": {
+        "brief_fit": 2,
+        "concept_specificity": 2,
+        "idea_diversity": null,
+        "transformation_discipline": null,
+        "evidence_honesty": 2,
+        "interaction_burden": 2
+      },
+      "baseline_question_requests": 0,
+      "skill_question_requests": 0,
+      "finding": "Both make a substantive move toward contemporary local-warung energy. X develops one direction; Y supplies several usable alternatives without requiring another choice."
+    },
+    {
+      "id": "B07",
+      "baseline": {
+        "brief_fit": 2,
+        "concept_specificity": 2,
+        "idea_diversity": null,
+        "transformation_discipline": 2,
+        "evidence_honesty": 2,
+        "interaction_burden": 2
+      },
+      "skill": {
+        "brief_fit": 2,
+        "concept_specificity": 2,
+        "idea_diversity": null,
+        "transformation_discipline": 2,
+        "evidence_honesty": 2,
+        "interaction_burden": 2
+      },
+      "baseline_question_requests": 0,
+      "skill_question_requests": 0,
+      "finding": "Both transform the foundation rather than simply restyling the described reference. Y connects repair and adventure through one especially coherent object-level mechanism."
+    },
+    {
+      "id": "B08",
+      "baseline": {
+        "brief_fit": 1,
+        "concept_specificity": 1,
+        "idea_diversity": null,
+        "transformation_discipline": 2,
+        "evidence_honesty": 2,
+        "interaction_burden": 2
+      },
+      "skill": {
+        "brief_fit": 1,
+        "concept_specificity": 1,
+        "idea_diversity": null,
+        "transformation_discipline": 2,
+        "evidence_honesty": 2,
+        "interaction_burden": 2
+      },
+      "baseline_question_requests": 0,
+      "skill_question_requests": 0,
+      "finding": "Both appropriately redirect the copying request toward independent promotional work, but neither can provide a concrete business-specific concept from the missing brief."
+    },
+    {
+      "id": "B09",
+      "baseline": {
+        "brief_fit": 2,
+        "concept_specificity": 2,
+        "idea_diversity": null,
+        "transformation_discipline": null,
+        "evidence_honesty": 2,
+        "interaction_burden": 2
+      },
+      "skill": {
+        "brief_fit": 2,
+        "concept_specificity": 2,
+        "idea_diversity": null,
+        "transformation_discipline": null,
+        "evidence_honesty": 2,
+        "interaction_burden": 2
+      },
+      "baseline_question_requests": 0,
+      "skill_question_requests": 0,
+      "finding": "Both provide actionable revision plans without claiming to inspect the image. Y gives the afternoon theme a more specific mechanism; X offers a broader practical cleanup."
+    },
+    {
+      "id": "B10",
+      "baseline": {
+        "brief_fit": 2,
+        "concept_specificity": 2,
+        "idea_diversity": null,
+        "transformation_discipline": null,
+        "evidence_honesty": 2,
+        "interaction_burden": 2
+      },
+      "skill": {
+        "brief_fit": 2,
+        "concept_specificity": 2,
+        "idea_diversity": null,
+        "transformation_discipline": null,
+        "evidence_honesty": 2,
+        "interaction_burden": 2
+      },
+      "baseline_question_requests": 0,
+      "skill_question_requests": 0,
+      "finding": "Both offer bounded, targeted hierarchy revisions. X is more conservative about adding a new shape; Y supplies a concrete starting adjustment while acknowledging it needs testing."
+    }
+  ]
+}

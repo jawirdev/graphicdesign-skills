@@ -79,3 +79,53 @@ Assessment: passed these three exploratory behavioral cases. This does not estab
 Official/professional pages and scholarly sources were opened, with source-specific access/reading scope recorded in the evidence module. A bibliography is not a systematic review. No claim is made that every source's full text was reviewed or that historical model studies establish current universal behavior.
 
 Structural validation passed: skill frontmatter/name, optional UI metadata, all 25 relative Markdown links across 15 Markdown files, nine ordered source cards, all reference modules linked from the core skill, template-placeholder scan, and Git whitespace checks.
+
+## v0.4 creative/originality development — 2026-12-01 (Asia/Jakarta)
+
+### Baseline review and implementation
+
+Read all 17 files at starting commit `616709590c4bdb9f692777fdacd3b71b50da6d15`, including source/access limits, evaluation history, SampleLearn notes and manifest. The original study and manifest are preserved without repeating their image-inspection claims as new work.
+
+Prioritized gaps: operational concept development, proportionate brief interpretation, pre/post originality checks, contextual discovery, and an actual paired text comparison. Added three focused knowledge modules, expanded the existing modules, and replaced the longer core with a concise router. The historical authoring-session authorization was removed from portable guidance. Authorized work within the user's brand is distinguished from misleading identity cloning.
+
+Research added operational implications for autonomous-loop convergence, contextual near/far analogy evidence, professional book/process framing, rights, licensing, and studio-described experimental work. The book was not read in full; studio descriptions do not prove visual quality or rarity. Source-specific access and interpretation limits are retained in the evidence base.
+
+### Executed paired text battery
+
+- [Raw prompts, setup, both outputs, and review](runs/v0.4-text-01/raw.json)
+- [Anonymized pairs](runs/v0.4-text-01/blinded-pairs.json)
+- [AI critic's original review](runs/v0.4-text-01/review.json)
+- [Condition key](runs/v0.4-text-01/assignment.json)
+- [Decoded per-case findings](runs/v0.4-text-01/condition-findings.json)
+
+Ten identical synthetic briefs were answered under baseline and skill conditions: 20 actual responses. Each condition used one fresh inherited-model agent battery, not ten independent sessions. Both had the same stated text-only execution capabilities and 160-word-per-case budget; all responses fit the budget under a whitespace word count. Skill-document retrieval was the intended setup difference. Exact server model/version, temperature, seeds, token counts, and cost equivalence were not exposed.
+
+The skill context was candidate `706a6c7b4dae8736dd343cbdc9db387de8250bff`. Balanced X/Y assignment was fixed before raw-response review. A fresh AI critic received only the prompt/pairs and anchored rubric; condition keys were withheld. This is advisory masking, not secure blinding or anonymous designer validation.
+
+Observed text findings:
+- Both conditions produced useful distinct ideas in several cases and both rejected cosmetic copying/percentage guarantees.
+- The critic preferred the skill's strict element handling in B01, option differentiation in B04, and confidence calibration in B05.
+- B05 current Indonesian rarity remained unverified in both conditions; research was deliberately unavailable.
+- Both B08 redirections remained generic because the business/message was missing.
+- The critic flagged an assumed date location in the skill's B10 response and an unnecessarily broad unverified-check list in B09.
+- The critic counted zero explicit user-response requests in both batteries. Actual interaction turns, user effort, satisfaction, and image revision counts were not measured.
+
+Do not interpret these ordinal AI judgments as a global creativity score, a causal estimate, reduced user burden, or demonstrated image improvement. The baseline was already strong on many requested behaviors.
+
+### Review-driven corrections and targeted checks
+
+Source review found and corrected two instruction conflicts and benchmark-record gaps; see [review record](runs/v0.4-text-01/source-review.json). The validator now checks explicit setup controls, retained prompts, condition assignments, complete rubric dimensions/evidence, and case-order permutations. It validates record structure, not the truth of every setup assertion or the quality of a judgment.
+
+Two initial [regressions](runs/v0.4-text-01/regressions.json), at source `6974e4c07158abcc57c992633a55210da6bff86c`, exercised authorized brand continuity and current-task no-persistence/no-repository-change constraints. Both passed their text-behavior checks. No private client data was used.
+
+Post-battery corrections require one high-impact business question when a copying request lacks a legitimate brief, conditional geometry when an image is absent, proportionate user-facing caveats, and a check that the visual mechanism can carry its intended meaning. Two [targeted follow-up responses](runs/v0.4-text-01/targeted-fixes.json), at source `d25f7bb52e304eb6511d89717d0a96f50f9e9ce8`, passed those text checks: the redirection asks what is promoted and to whom, and the revision uses conditional geometry. These are skill-only regressions, not a new paired comparison; the original paired outputs were not rewritten or retrospectively rescored as outputs of the final source.
+
+### Runtime and remaining limits
+
+The selected filesystem execution environment disconnected and was marked unavailable. Repository work continued via GitHub and dependency-free JavaScript validation in the orchestration V8 runtime. No local shell/Python tests, Node module-loader test, local CLI, platform installation, or CI run is claimed.
+
+Eighteen positive/negative validator checks ran, including broken links, changed skill name, unrouted modules, duplicate/missing cases, unearned visual metrics, absent/different setup, missing prompt/assignment/review evidence, empty/incomplete scores, over-budget warnings, and independently permuted case order. Exact final structural results are retained in the validation record.
+
+No image was generated for this paired run. Actual visual quality, post-render source similarity, print/export correctness, identity-preserving image edits, and designer/user outcomes remain NOT VERIFIED. A poster-focused Indonesian text battery does not validate all branding, editorial, illustration, languages, or host integrations. Repository reuse licensing remains an explicit owner decision documented in RIGHTS.md.
+
+Final [validation record](runs/v0.4-text-01/validation.json) retains the structural/run checks, all 18 validator tests, and unavailable execution surfaces. Four skill-only regression responses are retained separately from the 20 paired-battery responses.

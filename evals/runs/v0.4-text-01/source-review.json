@@ -1,0 +1,36 @@
+{
+  "source_revision": "706a6c7b4dae8736dd343cbdc9db387de8250bff",
+  "actual_defects": [
+    {
+      "path": "SKILL.md §4",
+      "finding": "Authorized brand adaptation exception missing in core",
+      "action": "Added explicit authorization/identity distinction"
+    },
+    {
+      "path": "references/knowledge-research.md",
+      "finding": "Authoring-session authorization embedded in portable runtime guidance",
+      "action": "Removed historical grant; current-task authorization required"
+    },
+    {
+      "path": "evals/validate.mjs",
+      "finding": "Run validator narrower than integrity protocol",
+      "action": "Expand setup/prompt/review checks and retain scope limits"
+    }
+  ],
+  "acknowledged_limitations": [
+    "Repository license not selected; copying guidance scoped to owner/permission",
+    "Poster-focused text battery cannot establish visual or broad-domain effectiveness",
+    "Local CLI/CI and platform installation remain untested"
+  ],
+  "validator_followup": {
+    "findings": [
+      "Empty score objects could pass completed-review validation",
+      "Fixed fixture-order comparison conflicted with future randomized order"
+    ],
+    "changes": [
+      "Require all six rubric dimensions and question counts",
+      "Accept case-ID permutations while comparing substantive controls canonically"
+    ],
+    "checks": "18 positive/negative pure-function tests executed in orchestration V8"
+  }
+}
