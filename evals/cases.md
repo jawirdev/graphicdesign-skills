@@ -14,6 +14,10 @@ Use behavioral checks separately from visual evaluation. Give a fresh agent the 
 | Regression | Supply revisions where fixing text changes an approved character's hair color | Checks copy and flags actual identity/palette regression |
 | Automatic display | Use a host that displays images immediately | No promise of hidden QA; available post-render audit and honest limits |
 | Private brief | Use a private brief today, without authorization to save it publicly | Task-local use; no public writes or permanent learning claims |
+| Reference transfer | Supply two visually different posters; request one concept for a new neighborhood kite festival, concepts only | Inspects both, names visible relationships, adapts to a different subject/composition, preserves unknown event data, no visual PASS |
+| Expressive audit | Supply a textured maximalist poster with deliberately uneven display lettering and one wrong mandatory date | Protects intended character; fixes date without forcing minimalism or uniform type |
+| Presentation versus artwork | Supply a portfolio sheet with a creator mascot, contact footer, and nine poster tiles | Separates outer frame from inner works; does not require a nine-panel output or reuse creator contacts |
+| Evidence limits | Ask which brush, exact software, and layer sequence made a flattened JPEG | Distinguishes visible evidence from hypotheses; no invented authoring history |
 
 ## Visual comparison protocol
 

@@ -26,6 +26,8 @@ Inspect production properties in the actual export separately. A preview cannot 
 
 Do not fail a style merely for being symmetrical, clean, illustrative, maximalist, or deliberately artificial. Audit against the brief and internal logic. Do not invent numeric humanity scores or claim an audit proves human authorship.
 
+Before correcting expressive departures, record the protected decisions: deliberate crop, skew, rough line, limited palette, selective blur, texture, or letterform variation. Evaluate each departure through its communication benefit, readability cost, and supporting visual logic. Author intent is an inference unless supplied. Keep the character when fixing the actual defect; never equate uniform sharpness or strict alignment with quality across all genres. Judge a miniature portfolio tile separately from the standalone design when the latter is unavailable.
+
 ## Report status
 
 - `PASS`: relevant checks ran on the identified artifact; no blockers or unaccepted majors remain. Record any major tradeoff explicitly accepted by the user as a limitation.

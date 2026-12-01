@@ -2,7 +2,7 @@
 
 Skills untuk membantu AI membuat gambar dan desain grafis dengan konsep yang punya alasan, keputusan visual yang sesuai brief, serta hasil yang diperiksa sebelum diserahkan.
 
-Fondasi v0.1: **Graphicdesign Art Direction**, untuk desainer yang membutuhkan ide segar, eksplorasi visual, atau perbaikan hasil generatif yang terasa generik dan kaku.
+Versi v0.2: **Graphicdesign Art Direction**, untuk desainer yang membutuhkan ide segar, eksplorasi visual, atau perbaikan hasil generatif yang terasa generik dan kaku. Pembaruan ini menambahkan metode belajar dari referensi visual dan audit yang menjaga karakter desain.
 
 ## Cara kerja
 
@@ -40,6 +40,10 @@ Instruksi inti berbahasa Inggris untuk portabilitas; jawaban mengikuti bahasa pe
 | [Riset tren](skills/graphicdesign-art-direction/references/trend-research.md) | Kesegaran dan adaptasi referensi |
 | [Audit](skills/graphicdesign-art-direction/references/visual-audit.md) | Pemeriksaan artefak dan revisi |
 | [Format kerja](skills/graphicdesign-art-direction/references/work-records.md) | Brief, arahan render, dan catatan audit |
+| [Belajar dari referensi](skills/graphicdesign-art-direction/references/reference-learning.md) | Membaca ide, layout, lettering, garis, dan material tanpa menyalin |
+| [Studi SampleLearn 01](studies/samplelearn-01.md) | Pengamatan 87 gambar, pembacaan individual 16 contoh, dan pelajaran untuk skill |
 | [Evaluasi](evals/cases.md) | Kasus uji dan protokol pembandingan |
+
+Studi SampleLearn mengajarkan hubungan antarbagian, bukan satu gaya wajib: komposisi menyesuaikan aset; lettering bisa menjadi gambar; setiap jenis garis punya fungsi; kepadatan perlu jenjang; keputusan ekspresif tidak otomatis dibetulkan menjadi seragam. Bukti visual dipisahkan dari dugaan niat dan proses pembuat. Gambar sumber tidak disalin ke repository publik. Studi ini bukan benchmark kualitas generasi gambar atau bukti tren terkini.
 
 Pengembangan berikutnya mengikuti bukti penggunaan nyata: perbaiki aturan ketika ditemukan kegagalan, simpan prinsip yang berguna, dan perbarui referensi tren secara terpisah.

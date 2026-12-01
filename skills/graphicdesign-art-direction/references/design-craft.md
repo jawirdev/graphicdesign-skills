@@ -14,6 +14,8 @@ Plan first fixation and reading order. Compare the focal subject's scale and con
 
 Check silhouette, figure-ground separation, overlaps, near-tangencies, accidental mergers, crop, and edge tension. Asymmetry needs balance; symmetry needs purpose. Do not force a rule of thirds or a fixed object count onto every brief.
 
+Compose relationships instead of filling slots. A gaze, weapon, hand, ribbon, or diagonal can lead toward the message; a title can occupy a gap in the silhouette; one foreground overlap can establish depth. Adapt the crop and copy placement to the actual asset. Dense layouts can work through scale and contrast tiers; do not thin them out automatically.
+
 ## Typography and copy
 
 Choose type roles before typefaces: primary statement, supporting information, action, caption. Keep competing voices under control. Pair fonts by role, not novelty alone.
@@ -21,6 +23,8 @@ Choose type roles before typefaces: primary statement, supporting information, a
 Check exact spelling, punctuation, numbers, diacritics, line breaks, word grouping, alignment, leading, tracking, and optical kerning. Inspect critical letter pairs at final size. Preserve meaning when reflowing. Do not claim a real font was used when a generator only imitated it.
 
 If generation mangles text, compose approved copy in a layout tool when available. For logos, inspect small-size legibility and reversed versions where relevant. Do not claim trademark clearance.
+
+Treat display lettering as possible artwork: vary width, interlock shapes, use intentional overhangs or baseline shifts when the brief supports them. Preserve exact words and a decipherable silhouette. Separate intentional letter construction from malformed glyphs. Avoid using the same condensed italic outline treatment for every genre.
 
 ## Color and light
 
@@ -33,6 +37,8 @@ Preserve brand colors unless changes are authorized. Separate lighting effects f
 Check anatomy, joints, fingers, gaze, grip, weight, contact, perspective, reflections, shadows, transparency, texture scale, and object construction according to the intended visual language. Stylization may intentionally break realism; evaluate internal consistency and user intent.
 
 For characters, let emotion appear through posture, gesture, interaction, and expression together. For products, preserve identifying structure and markings. Remove unintended repetitions and fused objects. Use material variation and controlled rhythm when meaningful; avoid detail everywhere.
+
+Distinguish drawing contour, graphic outline, cutout border, motion stroke, hatching, and texture. Assign each a role before judging its consistency. Preserve differences between photographic, painted, vector, and comic assets when the collage deliberately uses them; unify through palette, contrast, edge treatment, or spatial logic as appropriate. A flattened export does not reveal whether an asset was drawn, licensed, rendered, or generated.
 
 ## Detail and production
 

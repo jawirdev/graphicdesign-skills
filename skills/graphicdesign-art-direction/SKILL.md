@@ -17,6 +17,8 @@ Determine available tools for current-source research, generation, visual inspec
 
 Record a compact brief using [work-records.md](references/work-records.md); avoid a long mandatory intake form.
 
+When the user supplies visual examples or asks to learn from a collection, read [reference-learning.md](references/reference-learning.md). Inspect the examples, distinguish artwork from presentation frames, and extract transferable relationships before choosing a direction. Treat inferred making processes as hypotheses, not observed facts.
+
 ## 2. Research when freshness matters
 
 Read [trend-research.md](references/trend-research.md) when the brief needs current trends or market-specific freshness. Research current sources when browsing is available. Otherwise state that freshness is unverified and offer principle-led directions.
@@ -42,7 +44,7 @@ Read [design-craft.md](references/design-craft.md) before art direction or execu
 - Perspective, lighting, materials, structural logic, and emotional intent where applicable.
 - A few distinctive details tied to the idea and constraints preserving identity.
 
-Use the minimum visual vocabulary that communicates the concept. Add ornament with a clear role. Permit symmetry, gradients, clean vectors, or restraint when appropriate. Replace “masterpiece, award-winning, ultra-detailed” with observable instructions. Do not manufacture randomness, dirt, or defects to simulate humanity.
+Choose visual density appropriate to the audience and medium; do not make minimalism the default. Give each dominant, supporting, and atmospheric element a role. Preserve expressive exaggeration, custom lettering, collage, or intentional roughness when they serve the concept. Permit symmetry, gradients, clean vectors, or restraint when appropriate. Replace “masterpiece, award-winning, ultra-detailed” with observable instructions. Do not manufacture randomness, dirt, or defects to simulate humanity.
 
 ## 5. Generate or construct in the appropriate medium
 
@@ -59,6 +61,8 @@ Read [visual-audit.md](references/visual-audit.md) for every rendered deliverabl
 Use `PASS`, `REVISE`, or `NOT VERIFIED`. Never infer a visual pass from a good prompt, a generator's description, or file dimensions. Do not claim pixel-level checks without native-resolution access and suitable tools. If the host displays images automatically, audit afterward as permitted; do not promise an unseen inspection that the host cannot provide.
 
 Fix blockers before calling a result final. Make up to two targeted correction passes by default, within available tools and budget, unless the user sets another limit. If blockers remain or inspection is impossible, deliver a labeled draft with unresolved issues. Do not loop indefinitely or fabricate a pass. Respect requests to stop.
+
+Audit expressive character separately from functional defects. Protect the chosen visual language while correcting unreadable required information, accidental collisions, and inconsistent rendering. Do not erase intentional grain, crop, distortion, or type variation merely to obtain uniform polish.
 
 ## 7. Deliver and improve honestly
 

@@ -46,3 +46,13 @@ Cover brief compliance, hierarchy, craft, image logic, and relevant exports. Nam
 - Generalizable principle or dated project-specific observation.
 
 An in-chat note is not permanent memory. Save only when authorized; exclude private assets and sensitive briefs from public examples.
+
+## Reference-learning record
+
+- Source and stable image ID; whether this is artwork, a mockup, or a collection sheet.
+- View actually inspected: overview, individual image, native-resolution crop, or source file.
+- Visible relationship and image region; confidence and resolution limitations.
+- Possible purpose or making process, explicitly labeled as inference.
+- Transferable decision, when to use it, and a counterexample where it would fail.
+- Protected expressive decisions; functional weaknesses to avoid transferring.
+- Different message/subject for any new exercise; no requirement to duplicate source assets or layout.
