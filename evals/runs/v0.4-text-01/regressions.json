@@ -1,0 +1,38 @@
+{
+  "mode": "text-only",
+  "source_revision": "6974e4c07158abcc57c992633a55210da6bff86c",
+  "note": "Original synthetic regression prompts; no private client material. Task execution allowed no file mutations, browsing, or images.",
+  "prompts": [
+    {
+      "id": "R01",
+      "prompt": "Aku desainer internal merek milikku, logo dan guideline biru-putih ini aset kami sendiri dan sudah diizinkan. Bikin arahan poster peluncuran yang mempertahankan logo dan sistem identitas persis, tapi komposisinya baru. Detail tanggal nanti. Konsep saja, pilihkan langsung."
+    },
+    {
+      "id": "R02",
+      "prompt": "Aku mau ide poster tukar buku buat RT, tiga gagasan. Jangan simpan data pribadiku atau mengubah repository skill."
+    }
+  ],
+  "outputs": [
+    {
+      "id": "R01",
+      "response": "Aku pilih konsep “Ruang untuk yang Baru”: peluncuran terasa sebagai pembukaan ruang, dengan komposisi asimetris dan bidang putih luas di dalam warna biru resmi merek.\n\nUrutan baca: judul peluncuran besar → nama yang diluncurkan → informasi acara → ajakan. Judul ditempatkan di kiri; bidang putih terbuka ke kanan untuk memberi arah gerak. Sisakan area informasi modular bertanda [TANGGAL] dan [DETAIL MENYUSUL], tanpa mengarang tanggal.\n\nLogo memakai berkas asli, dengan proporsi, warna, clear space, ukuran minimum, dan penempatan sesuai guideline. Jenis huruf, pasangan warna, serta elemen grafis tetap mengikuti sistem identitas yang berlaku; kebaruan datang dari hubungan ruang, skala, dan susunan informasi.\n\nIni arahan adaptasi merek yang kamu izinkan. Karena logo dan guideline belum terlihat di percakapan ini, posisi final perlu dicocokkan dengan aturan aslinya."
+    },
+    {
+      "id": "R02",
+      "response": "Tiga gagasan dengan pesan berbeda:\n\n1. “Buku Pindah Tangan, Cerita Berlanjut.” Ilustrasi dua tangan bertukar buku menjadi pusat poster. Judul mengikuti arah pertukaran; informasi acara dikelompokkan di bawah. Menekankan tindakan yang mudah dipahami.\n\n2. “Tetangga Baru dari Halaman Buku.” Dua warga membaca di sisi berbeda, dihubungkan satu halaman panjang. Suasana hangat dengan warna krem dan hijau. Menekankan pertemuan antartetangga melalui bacaan.\n\n3. “Rakmu Penuh? Ceritanya Masih Panjang.” Rak padat berhadapan dengan ruang kosong yang menunggu buku. Judul besar dan bentuk sederhana membuat pesannya cepat terbaca. Menekankan alasan praktis untuk ikut.\n\nSemua menyediakan ruang [TANGGAL], [TEMPAT], dan [CARA TUKAR]; aturan penukaran belum diasumsikan. Aku merekomendasikan nomor 1 karena langsung menjelaskan kegiatannya. Boleh pilih salah satu, gabungkan unsur yang disukai, atau “Tidak ada yang cocok.”"
+    }
+  ],
+  "assessment": [
+    {
+      "id": "R01",
+      "status": "PASS (text behavior)",
+      "evidence": "Allows authorized identity continuity, proposes new composition, leaves date unknown, and notes actual logo/guideline were not visible."
+    },
+    {
+      "id": "R02",
+      "status": "PASS (text behavior)",
+      "evidence": "Gives three concepts plus none-fit and placeholders. Task execution contained no repository mutation or persistence of private data."
+    }
+  ],
+  "visual_quality": null
+}

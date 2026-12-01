@@ -34,7 +34,7 @@ For each candidate record:
 - Why it differs from the other candidates.
 - Execution risk and reference-dependence risk.
 
-Remove colorway duplicates. If changing the palette makes two candidates identical, explore another proposition. Apply a substitution test: if replacing the logo/product name makes the idea fit almost any competitor, add a brief-specific relationship or rethink it.
+Test whether the proposed visual relationship actually expresses its intended meaning or depends entirely on an explanatory paragraph. Where uncertain, label it a hypothesis to prototype; do not treat an evocative concept name as proof the image will communicate it. Remove colorway duplicates. If changing the palette makes two candidates identical, explore another proposition. Apply a substitution test: if replacing the logo/product name makes the idea fit almost any competitor, add a brief-specific relationship or rethink it.
 
 Select on relevance, coherence, feasibility, distinctiveness, and the user's constraints. Do not collapse them into a made-up scientific score or reward complexity for itself.
 

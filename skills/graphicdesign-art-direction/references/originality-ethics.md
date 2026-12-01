@@ -35,7 +35,7 @@ Compare the concept/plan with the accessible reference set. Separate:
 
 Check the whole relationship, not just isolated ingredients. Ask whether a viewer could match the proposed design to one source through its signature arrangement despite changed nouns. A metaphor shared in the abstract is not automatically a copy; a very specific treatment plus structure may be concerning.
 
-If the plan depends on a distinctive source arrangement, reframe the message or rebuild composition and image relationships. Record what changed at the foundation. If a user requests cosmetic copying or a misleading identity clone, explain the specific concern briefly and offer a transformed direction. Exact reproduction of the user's own/authorized work can be legitimate; label it reproduction/adaptation rather than falsely claiming a newly independent concept.
+If the plan depends on a distinctive source arrangement, reframe the message or rebuild composition and image relationships. Record what changed at the foundation. If a user requests cosmetic copying or a misleading identity clone, explain the specific concern briefly and offer a transformed direction. If the legitimate business/message is unknown, ask one high-impact question about what is being promoted before presenting a business-specific concept. A generic hierarchy may be a provisional framework, not a finished creative solution. Exact reproduction of the user's own/authorized work can be legitimate; label it reproduction/adaptation rather than falsely claiming a newly independent concept.
 
 ## Post-generation originality audit
 

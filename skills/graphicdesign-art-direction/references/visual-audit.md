@@ -59,3 +59,5 @@ For a weak concept, revisit the creative mechanism before adding polish. For an 
 In each correction record the protected properties, changed properties, reason, inspected revision, and regressions. Required rechecks include exact copy, user-fixed identity/palette, composition character, and source resemblance. A correction plan is not proof of a corrected image.
 
 If the image is unavailable, offer a conditional diagnosis based on the user's description and say which checks cannot run. Do not turn a text description into a visual PASS. No amount of self-review establishes absolute originality or complete legal clearance.
+
+When no artifact is available, do not invent its present geometry. For example, preserve the approved symmetric system without asserting that the date is already centered; describe the placement conditionally. Keep the user-facing caveat proportionate to the actual request. Retain comprehensive checks in working records, but do not enumerate unrelated unverified topics as if the user had raised them.

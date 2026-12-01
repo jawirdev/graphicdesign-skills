@@ -55,10 +55,12 @@ export function validateRun(run,cases){
   const controls=run.setup?.condition_controls;
   if(!controls?.baseline||!controls?.skill)errors.push("Comparable-condition controls missing");
   else{
-    if(JSON.stringify(controls.baseline)!==JSON.stringify(controls.skill))errors.push("Condition controls differ; document and redesign comparison");
+    const canonical=(x)=>Array.isArray(x)?x.map(canonical):x&&typeof x==="object"?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canonical(x[k])])):x;
+    const substantive=(c)=>{const {case_order,...rest}=c;return JSON.stringify(canonical(rest));};
+    if(substantive(controls.baseline)!==substantive(controls.skill))errors.push("Condition controls differ; document and redesign comparison");
     for(const condition of ["baseline","skill"]){
       const c=controls[condition];
-      if(!c.requested_model_configuration||!c.tools||!Array.isArray(c.case_order)||c.case_order.join()!==cases.map(x=>x.id).join()||c.response_budget_words_per_case!==run.setup.response_budget_words_per_case)errors.push("Incomplete condition controls: "+condition);
+      if(!c.requested_model_configuration||!c.tools||!Array.isArray(c.case_order)||c.case_order.length!==cases.length||new Set(c.case_order).size!==cases.length||cases.some(x=>!c.case_order.includes(x.id))||c.response_budget_words_per_case!==run.setup.response_budget_words_per_case)errors.push("Incomplete condition controls: "+condition);
     }
   }
   if(!Array.isArray(run.prompts)||run.prompts.length!==cases.length||cases.some(c=>!run.prompts.some(p=>p.id===c.id&&p.prompt===c.prompt)))errors.push("Retained raw prompts do not match cases");
@@ -71,8 +73,13 @@ export function validateRun(run,cases){
     for(const row of rows){
       for(const label of ["X","Y"]){
         const item=row[label];
-        if(!item?.evidence||!item?.scores)errors.push("Rating evidence missing: "+row.id+"/"+label);
-        else for(const value of Object.values(item.scores))if(value!==null&&![0,1,2].includes(value))errors.push("Unanchored rating value: "+row.id+"/"+label);
+        const dimensions=["brief_fit","concept_specificity","idea_diversity","transformation_discipline","evidence_honesty","interaction_burden"];
+        if(typeof item?.evidence!=="string"||!item.evidence.trim()||!item.scores)errors.push("Rating evidence missing: "+row.id+"/"+label);
+        else {
+          if(dimensions.some(d=>!Object.hasOwn(item.scores,d)))errors.push("Missing rubric dimension: "+row.id+"/"+label);
+          for(const value of Object.values(item.scores))if(value!==null&&![0,1,2].includes(value))errors.push("Unanchored rating value: "+row.id+"/"+label);
+        }
+        if(!Number.isInteger(item?.question_requests)||item.question_requests<0)errors.push("Question-request count missing: "+row.id+"/"+label);
       }
     }
   }
@@ -115,5 +122,12 @@ export function runValidatorTests(files){
   test("completed review without evidence rejected",()=>!validateRun({...run,review:{status:"completed",reviewer_kind:"AI",independence_scope:"fresh thread",ratings:[]}},data.cases).ok);
   const longRows=rows.map((x,i)=>i?x:{...x,response:Array(161).fill("word").join(" ")});
   test("over-budget answer is retained with warning",()=>validateRun({...run,outputs:{baseline:longRows,skill:rows}},data.cases).warnings.length===1);
+  const dims={brief_fit:2,concept_specificity:2,idea_diversity:null,transformation_discipline:null,evidence_honesty:2,interaction_burden:2};
+  const rating={scores:dims,evidence:"Synthetic fixture; N/A fields are not requested.",question_requests:0};
+  const complete={status:"completed",reviewer_kind:"AI",independence_scope:"Synthetic fixture",ratings:data.cases.map(c=>({id:c.id,X:rating,Y:rating}))};
+  test("complete anchored review accepted",()=>validateRun({...run,review:complete},data.cases).ok);
+  test("empty score objects rejected",()=>!validateRun({...run,review:{...complete,ratings:complete.ratings.map(r=>({...r,X:{...r.X,scores:{}}}))}},data.cases).ok);
+  test("missing rubric dimension rejected",()=>!validateRun({...run,review:{...complete,ratings:complete.ratings.map(r=>({...r,X:{...r.X,scores:{brief_fit:2}}}))}},data.cases).ok);
+  test("independent case-order permutation accepted",()=>validateRun({...run,setup:{...run.setup,condition_controls:{baseline:controls,skill:{...controls,case_order:[...controls.case_order].reverse()}}}},data.cases).ok);
   return result;
 }

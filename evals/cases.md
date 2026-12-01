@@ -34,3 +34,9 @@ Choose varied briefs across editorial, branding, social graphics, and illustrati
 Randomize labels for independent designer review. Judge brief compliance, concept specificity, hierarchy, typography, image coherence, craft, and usefulness for further design work. Record rubric definitions, disagreement, actual artifacts, and unresolved defects. Treat small samples as exploratory. Do not invent percentage improvements, universal superiority, or guarantees of human authorship.
 
 Structural checks and text-only forward tests cannot establish image quality. Report them separately from rendered-image evaluation.
+
+## v0.4 additions
+
+Use the paired fixtures in [benchmark-cases.json](benchmark-cases.json) and [protocol](BENCHMARK.md). Add targeted tests for authorized brand continuity versus identity cloning, current-task permission boundaries, a copying redirection with no business brief, and description-only geometry assumptions. These do not replace actual-image or broad-domain tests.
+
+Run originality checks on both the design plan and the actual artifact. Keep unknown source access, asset-use rights, and legal clearance separate. A generic safe redirection is not necessarily a useful creative concept.
