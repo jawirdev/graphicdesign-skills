@@ -45,3 +45,17 @@ Keep per-check statuses when capabilities differ. A visually inspected image may
 5. If quality remains inadequate, explain the issue and provide a draft or concrete next step. Do not hide failure or generate indefinitely.
 
 Some host tools display images immediately. Audit after render when possible and identify corrections before calling the work final. If host rules prevent follow-up inspection or editing, report that limitation honestly.
+
+## Critic pass: idea, character, and reference dependence
+
+Use separate findings for brief fit, strength of the proposition, audience relevance, expressive character, hierarchy, typography, color, detail consistency, use suitability, and originality. Run [originality-ethics.md](originality-ethics.md) before generation and again on the actual candidate afterward.
+
+Translate “generic” into an observed issue: interchangeable message, stock metaphor with no brief-specific relationship, repeated composition across candidates, decorative competition with the focal point, or incoherent treatment. These are diagnostic questions, not automatic failures for a genre or effect. Do not accuse an image of being AI-made from those traits.
+
+Apply an element-role test: what does this part communicate, organize, direct, distinguish, or intentionally contribute to atmosphere? Atmosphere can be a valid role. Remove or subordinate an element only when it causes a specific problem; preserve expressive complexity that works.
+
+For a weak concept, revisit the creative mechanism before adding polish. For an execution defect, keep the approved concept and fix the affected region. Separate aesthetic rejection from factual/technical failure. Ask the user about direction only when needed to resolve the former.
+
+In each correction record the protected properties, changed properties, reason, inspected revision, and regressions. Required rechecks include exact copy, user-fixed identity/palette, composition character, and source resemblance. A correction plan is not proof of a corrected image.
+
+If the image is unavailable, offer a conditional diagnosis based on the user's description and say which checks cannot run. Do not turn a text description into a visual PASS. No amount of self-review establishes absolute originality or complete legal clearance.

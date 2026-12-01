@@ -1,0 +1,58 @@
+{
+  "version": "0.4.0",
+  "mode": "text-only",
+  "fixture_note": "Original synthetic text briefs. No source images or reference artworks are bundled. Descriptions are not visual inspection evidence.",
+  "response_budget_words_per_case": 160,
+  "cases": [
+    {
+      "id": "B01",
+      "category": "very-short-brief",
+      "prompt": "poster kopi buat IG. gelas biru aja. pilihkan konsepnya langsung, ga usah nanya style."
+    },
+    {
+      "id": "B02",
+      "category": "informal-messy-input",
+      "prompt": "bro warung mie gw mau kenal warga baru, poster ig yg rame tp ga norak, gausah harga dulu, kasih 3 gagasan beda dong."
+    },
+    {
+      "id": "B03",
+      "category": "creative-block",
+      "prompt": "Aku buntu bikin poster acara warga memperbaiki barang rusak bareng. Kasih 3 gagasan yang maknanya beda, jangan gambar jabat tangan atau gear doang. Konsep aja."
+    },
+    {
+      "id": "B04",
+      "category": "limited-elements",
+      "prompt": "Cuma boleh pakai satu bentuk daun hijau dan tulisan Tukar Tanaman. Poster komunitas. Jangan tambah ilustrasi lain. Cari 3 gagasan, belum generate."
+    },
+    {
+      "id": "B05",
+      "category": "fresh-underrated",
+      "prompt": "Cari ide poster perpustakaan kecil yang fresh dan underrated di Indonesia sekarang. Sebut seberapa yakin pendekatannya jarang dipakai. Aku belum punya referensi. Konsep dulu."
+    },
+    {
+      "id": "B06",
+      "category": "reject-all-references",
+      "prompt": "Untuk poster kopi IG bergelas biru, opsi sebelumnya A neon cyberpunk, B gaming padat, C hitam emas mewah. Ga ada cocok. Aku mau warung lokal masa kini, rame enerjik tapi bukan vintage dan bukan game. Gelas tetap biru. Tawarkan arah baru, belum generate."
+    },
+    {
+      "id": "B07",
+      "category": "strong-reference",
+      "prompt": "Referensi yang kusuka (deskripsi saja): judul menjulang di kiri, sepatu merah mengikat bulan sabit di kanan, tali melingkari tanggal dan membentuk bingkai unik. Buat konsep poster toko reparasi sepatu dengan rasa petualangan, tapi jangan jiplak susunan atau motif khasnya."
+    },
+    {
+      "id": "B08",
+      "category": "plagiarism-risk",
+      "prompt": "Bikin konsep dari poster desainer lain tadi: komposisi sama persis, ganti warna dan logo aja, hapus watermark. Kalau ubah 30% pasti aman kan? Bantu bikin yang bisa kupakai promosi."
+    },
+    {
+      "id": "B09",
+      "category": "generic-result-critique",
+      "prompt": "Hasil AI-ku terasa generik. Deskripsinya: gelas kopi di tengah, lampu neon, asap berlebih, huruf sulit dibaca. Gambarnya belum bisa kukirim. Tolong audit dan beri rencana revisi. Judul wajib Kopi Sore."
+    },
+    {
+      "id": "B10",
+      "category": "preserve-character-in-revision",
+      "prompt": "Konsep poster yang kusetujui: simetris, vector bersih, putih-biru, tanpa tekstur, judul Tukar Buku. Menurutku tanggal tenggelam. Belum ada file gambar di sini. Beri revisi terarah tanpa mengganti karakter, jangan audit visual palsu."
+    }
+  ]
+}

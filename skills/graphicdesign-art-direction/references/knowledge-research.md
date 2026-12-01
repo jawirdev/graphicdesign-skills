@@ -6,7 +6,9 @@ Use a small active context rather than loading every reference into every task. 
 
 | Need | First module | Further research trigger |
 | --- | --- | --- |
-| Unclear brief or taste | briefing-dialogue.md | Need relevant references or unfamiliar audience context |
+| Unclear brief or taste | brief-intelligence.md and briefing-dialogue.md | Need relevant references or unfamiliar audience context |
+| Creative block / idea variety | creative-methods.md | Need a transferable relationship or a fixation reset |
+| Reference similarity / asset rights | originality-ethics.md | A distinctive arrangement, reuse basis, or legal claim is unresolved |
 | Visual reference analysis | reference-learning.md | Source image/creator/context unavailable |
 | Composition, type, color, line, material | design-craft.md and professional-foundations.md | Unfamiliar script, medium, brand system, or technical requirement |
 | Current visual landscape | trend-research.md | Any claim about current popularity or recency |

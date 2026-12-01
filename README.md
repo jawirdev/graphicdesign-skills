@@ -2,7 +2,7 @@
 
 Skills untuk membantu AI membuat gambar dan desain grafis dengan konsep yang punya alasan, keputusan visual yang sesuai brief, serta hasil yang diperiksa sebelum diserahkan.
 
-Versi v0.3: **Graphicdesign Art Direction**, untuk desainer yang membutuhkan ide segar, eksplorasi visual, atau perbaikan hasil generatif yang terasa generik dan kaku. Pembaruan ini menambahkan pengerucutan brief melalui pilihan referensi dan feedback, serta dasar profesional dan penelitian dengan batas penerapan yang jelas.
+Versi v0.4: **Graphicdesign Art Direction**, berkembang sebagai AI Creative Director & Graphic Design Intelligence. Prinsipnya: **Simple Input. Deep Creative Thinking. Exceptional Output.** Pembaruan ini mengoperasionalkan brief sederhana, pemecah creative block, penemuan arah yang relevan, serta audit orisinalitas sebelum dan sesudah generasi. Kualitas tetap harus dibuktikan lewat hasil dan evaluasi.
 
 ## Cara kerja
 
@@ -10,8 +10,8 @@ Versi v0.3: **Graphicdesign Art Direction**, untuk desainer yang membutuhkan ide
 2. Untuk brief terbuka, sajikan beberapa arah di chat dan opsi **“Tidak ada yang cocok.”** Tampilkan referensi visual yang benar-benar tersedia; beri label jika hanya deskripsi.
 3. Catat bagian yang disukai dan ditolak; perbaiki pilihan sampai arah cukup jelas. Penolakan tidak dianggap persetujuan.
 4. Cari pengetahuan atau referensi tambahan sesuai kebutuhan. Koleksi contoh adalah pelengkap, bukan batas gaya.
-5. Setelah arah dipilih atau didelegasikan, rangkum brief dan buat desain tanpa meminta konfirmasi berulang.
-6. Audit hasil nyata terhadap brief dan kualitas visual; revisi cacat serta buka ulang arah jika masalahnya konsep.
+5. Setelah arah dipilih atau didelegasikan, rangkum brief, periksa independensi konsep dan dasar penggunaan aset, lalu buat desain tanpa konfirmasi berulang.
+6. Audit hasil nyata terhadap brief, kualitas visual, dan kemiripan referensi; revisi struktur jika terlalu menyerupai sumber, serta pertahankan karakter yang sudah disetujui.
 7. Serahkan hasil dengan status audit yang jujur.
 
 Brief yang sudah rinci atau instruksi “pilihkan, langsung buat” dapat langsung dikerjakan. Skill tidak memaksakan proses pemilihan kepada pengguna yang sudah menentukan arah.
@@ -42,10 +42,13 @@ Instruksi inti berbahasa Inggris untuk portabilitas; jawaban mengikuti bahasa pe
 | [Riset tren](skills/graphicdesign-art-direction/references/trend-research.md) | Kesegaran dan adaptasi referensi |
 | [Audit](skills/graphicdesign-art-direction/references/visual-audit.md) | Pemeriksaan artefak dan revisi |
 | [Format kerja](skills/graphicdesign-art-direction/references/work-records.md) | Brief, arahan render, dan catatan audit |
+| [Brief intelligence](skills/graphicdesign-art-direction/references/brief-intelligence.md) | Membaca bahasa informal, asumsi, konteks, dan pertanyaan berdampak tinggi |
+| [Metode kreatif](skills/graphicdesign-art-direction/references/creative-methods.md) | Reframing, analogi, metafora, perbedaan gagasan, dan pemecah fixation |
+| [Orisinalitas dan etika](skills/graphicdesign-art-direction/references/originality-ethics.md) | ATM, ledger sumber, audit struktur sebelum/sesudah generasi, dan status hak aset |
 | [Dialog brief](skills/graphicdesign-art-direction/references/briefing-dialogue.md) | Pilihan di chat, penolakan, preferensi, dan kesiapan generate |
 | [Belajar dari referensi](skills/graphicdesign-art-direction/references/reference-learning.md) | Membaca ide, layout, lettering, garis, dan material tanpa menyalin |
 | [Dasar profesional](skills/graphicdesign-art-direction/references/professional-foundations.md) | Komunikasi, persepsi, tipografi, warna, dan produksi |
-| [Basis bukti](skills/graphicdesign-art-direction/references/evidence-base.md) | Sembilan sumber terpilih beserta akses, temuan, penerapan, dan batasnya |
+| [Basis bukti](skills/graphicdesign-art-direction/references/evidence-base.md) | Kartu sumber terpilih beserta akses, temuan, penerapan, dan batasnya |
 | [Riset dan pengetahuan](skills/graphicdesign-art-direction/references/knowledge-research.md) | Memilih modul, memeriksa sumber, dan menyintesis pengetahuan sesuai brief |
 | [Studi SampleLearn 01](studies/samplelearn-01.md) | Pengamatan 87 gambar, pembacaan individual 16 contoh, dan pelajaran untuk skill |
 | [Evaluasi](evals/cases.md) | Kasus uji dan protokol pembandingan |
@@ -55,3 +58,15 @@ Studi SampleLearn mengajarkan hubungan antarbagian, bukan satu gaya wajib: kompo
 Pengembangan berikutnya mengikuti bukti penggunaan nyata: perbaiki aturan ketika ditemukan kegagalan, simpan prinsip yang berguna, dan perbarui referensi tren secara terpisah.
 
 Pengetahuan disusun modular dan dipanggil sesuai tugas. Pedoman Design Council, W3C, IBM, dan Adobe dipisahkan dari kajian persepsi serta penelitian kreativitas manusia–AI. Sumber yang baru terbaca abstrak atau cuplikannya ditandai. Ini fondasi yang dapat diperluas, bukan klaim telah menguasai semua desain grafis atau melatih ulang model.
+
+## Orisinalitas sebagai prioritas
+
+ATM berarti mengamati pemecahan masalah, mempelajari mekanismenya, lalu membangun konsep dan ekspresi baru. Mengganti warna, font, logo, atau objek tidak otomatis menghasilkan desain yang independen. Mencampur banyak referensi juga bukan jaminan.
+
+Audit membedakan prinsip umum, ekspresi khas, kemiripan hasil, etika, dan dasar penggunaan aset. Penilaian terbatas pada sumber yang benar-benar diperiksa. Tidak ada sertifikat “bebas plagiarisme”, aturan perubahan persentase, atau penyamaran karya AI sebagai handmade.
+
+## Evaluasi dan pemeliharaan
+
+[Protokol benchmark](evals/BENCHMARK.md) membandingkan baseline dan skill dengan brief serta kondisi yang sebanding. [Hasil aktual](evals/RESULTS.md) membedakan uji teks, inspeksi gambar, dan pengujian yang belum dijalankan. Modul validator murni JavaScript tersedia di [evals/validate.mjs](evals/validate.mjs); ia memeriksa struktur dan integritas catatan, bukan mutu artistik.
+
+Lihat [roadmap](ROADMAP.md), [changelog](CHANGELOG.md), [arsitektur](ARCHITECTURE.md), dan [status hak/lisensi](RIGHTS.md). Belum ada lisensi penggunaan ulang repository yang dipilih; publik di GitHub tidak sama dengan berlisensi open source.

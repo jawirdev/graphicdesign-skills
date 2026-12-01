@@ -1,4 +1,4 @@
 interface:
-  display_name: "Graphicdesign Art Direction"
-  short_description: "Refine briefs, direct concepts, and audit visual craft"
-  default_prompt: "Use $graphicdesign-art-direction to clarify my brief through visual choices, refine the direction from feedback, and create and audit the design when the direction is settled."
+  display_name: "Graphicdesign Creative Director"
+  short_description: "Simple briefs, distinctive ideas, and originality audits"
+  default_prompt: "Use $graphicdesign-art-direction to develop my simple brief into an original creative direction, execute with available tools, and audit the result honestly."

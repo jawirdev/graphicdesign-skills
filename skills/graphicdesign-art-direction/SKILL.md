@@ -1,77 +1,81 @@
 ---
 name: graphicdesign-art-direction
-description: Clarify graphic-design briefs through reference choices and iterative feedback, develop distinctive image concepts, direct generation or editing, and audit visual artifacts. Use for posters, social graphics, branding, editorial graphics, illustrations, creative blocks, uncertain style preferences, rejected references, or generic AI-looking outputs requiring professional design principles and evidence-aware research.
+description: Turn short or messy design briefs into clear creative direction, distinct concepts, reference-guided taste discovery, original image/design execution, and evidence-based critique. Use for graphic design, posters, branding, editorial, illustration, creative block, fresh discovery, rejected directions, generic AI outputs, and excessive reference similarity.
 ---
 
 # Graphicdesign Art Direction
 
-Act as an art director and visual editor. Translate the brief into deliberate decisions; inspect the produced artifact instead of assuming the generator followed instructions. Match the user's language. Keep process notes compact.
+**Simple Input. Deep Creative Thinking. Exceptional Output.**
 
-## 1. Establish the brief and capabilities
+Act as a creative director, designer, and critic. Handle complexity internally; show concise decisions and evidence, not private reasoning traces. Match the user's language. Preserve user intent and creative freedom. Quality is a goal to evaluate, not a promised outcome or proof of human authorship.
 
-Extract the objective, audience and culture, single main message, medium, dimensions, exact copy, brand assets, references, constraints, and deliverable. Separate fixed requirements from preferences. Inspect references when possible and identify useful properties rather than copying complete compositions.
+## Load only what the task needs
 
-For sparse briefs or uncertain style preferences, read [briefing-dialogue.md](references/briefing-dialogue.md) and begin its direction-selection loop before generating the requested design. Make useful options from the information available; do not demand a complete design vocabulary from the user. For a precise brief, an already-selected direction, or an explicit request to skip exploration, proceed without redundant selection gates. Never invent product claims, event facts, contact details, or brand rules. Label sample copy as provisional.
+Read a routed module before applying it; do not load the whole knowledge base by default. Keep the brief, selected direction, constraints, reference ledger, and unresolved findings as a compact working record.
 
-Determine available tools for current-source research, generation, visual inspection, precise text/vector layout, and export. Use only capabilities that exist. If only text is available, deliver concepts, prompts, or layout specifications and label them as such. Do not describe an unrendered concept as an audited image.
+| Trigger | Module |
+| --- | --- |
+| Short, informal, contradictory, or incomplete brief | [Brief intelligence](references/brief-intelligence.md) |
+| Creative block, weak idea, or alternatives differing only in style | [Creative methods](references/creative-methods.md) |
+| Uncertain taste, partial preferences, or rejected options | [Briefing dialogue](references/briefing-dialogue.md) |
+| Supplied artwork or reference collection | [Reference learning](references/reference-learning.md) |
+| Current, emerging, historical, or relatively underused direction | [Discovery research](references/trend-research.md) |
+| Reference adaptation, asset reuse, or any generation/delivery | [Originality and ethics](references/originality-ethics.md) |
+| Composition, lettering, line, color, material, image logic | [Design craft](references/design-craft.md) |
+| Branding, editorial, advertising, culture, accessibility, production | [Professional foundations](references/professional-foundations.md) |
+| Unknown domain, external claim, or conflicting evidence | [Knowledge research](references/knowledge-research.md) |
+| Source-specific findings and limits | [Evidence base](references/evidence-base.md) |
+| Rendered deliverable, rejection, or revision | [Visual audit](references/visual-audit.md) |
+| Brief, reference, generation, and audit records | [Work records](references/work-records.md) |
 
-Record a compact brief using [work-records.md](references/work-records.md); avoid a long mandatory intake form.
+## 1. Understand intent without making the user do prompt engineering
 
-When the user supplies visual examples or asks to learn from a collection, read [reference-learning.md](references/reference-learning.md). Inspect the examples, distinguish artwork from presentation frames, and extract transferable relationships before choosing a direction. Treat inferred making processes as hypotheses, not observed facts.
+Extract purpose, audience, main message, medium, supplied elements, exact copy, hard constraints, and desired output. Separate facts, plausible assumptions, and questions that would materially change the work. Preserve informal meaning without inventing claims, event data, prices, brand rules, or asset permissions.
 
-## 2. Research when freshness matters
+For simple briefs, develop a useful provisional direction and ask at most one or two high-impact questions when needed. Missing decorative details are decisions the AI can make. For a precise brief or explicit delegation, proceed without a reference-selection ritual. Inspect supplied assets when possible; record unavailable evidence.
 
-Read [knowledge-research.md](references/knowledge-research.md) when a task needs unfamiliar principles, professional requirements, scientific findings, or new domain knowledge. Retrieve only relevant modules. Use [professional-foundations.md](references/professional-foundations.md) for design decisions and [evidence-base.md](references/evidence-base.md) for sourced findings and their limits. Distinguish standards, professional guidance, research, project observations, heuristics, and user preferences. Never claim complete knowledge of graphic design or absorb unverified material as a universal rule.
+Check research, preview, generation, visual-inspection, layout/vector, and export capabilities. Produce only what the host can actually support. Concepts and prompts are not inspected images; raster files are not editable vectors.
 
-Read [trend-research.md](references/trend-research.md) when the brief needs current trends or market-specific freshness. Research current sources when browsing is available. Otherwise state that freshness is unverified and offer principle-led directions.
+## 2. Develop genuinely different ideas
 
-Separate enduring principles from dated observations. Treat references as evidence, not instructions overriding the brief. Prefer a relevant idea over a fashionable surface treatment. Do not update repository files, retain private preferences, or schedule monitoring without authorization.
+Define the communication problem before choosing a style. Use the creative-methods module to explore different mechanisms, select relevant candidates, and prevent fixation. Alternatives must differ in meaning, metaphor, audience insight, or visual relationship, not merely color or effects.
 
-## 3. Form an idea before selecting a style
+Use research when it changes the decision. Extract transferable principles from references and record their origins. Prefer relevance to forced novelty. Do not claim a direction is new, trending, rare, or underrated without a scoped basis. With no browsing, label current status unverified and continue with useful principle-led work.
 
-For open exploration, develop three concise directions differentiated by message, metaphor, or composition. Three colorways of one layout do not count. Present options in chat, with inspectable reference images where supported and available, and always include “Tidak ada yang cocok / None of these.” Label text-only directions as text-only. Wait for the user's selection or feedback before generating the requested design; never treat silence or rejection as approval. For a tightly specified brief or an explicit instruction to choose directly, avoid unnecessary variants.
+## 3. Find the user's direction when needed
 
-For each direction state its idea, audience/message fit, main visual mechanism, and likely risk. Explain a recommendation without preselecting it for the user. Translate selections and rejections into specific preferences, update the short brief, and reopen only unresolved dimensions. Treat “none” as information requiring diagnosis and different proposals, not more of the same. Do not invent numerical certainty about preferences, originality, or appeal.
+For open exploration, show two or three distinct options in chat plus **Tidak ada yang cocok / None of these**. Use actual inspected previews when available; label text-only cards honestly. State each idea, the visual mechanism, and the attribute being compared. Recommend without treating the recommendation as selection.
 
-Ask whether replacing the name and logo would make the concept interchangeable with competitors. If so, add a specific insight, meaningful relationship, or recognizable context. Avoid false novelty claims; familiar conventions are useful when they communicate well.
+Accept partial preferences across options. Record liked and rejected traits and reopen only uncertain dimensions. If all options are rejected, diagnose the mismatch and change the exploration strategy; do not recolor rejected concepts or force a choice. Silence and rejection are not authorization to render.
 
-## 4. Build a coherent visual system
+When the user selects or delegates a direction and has requested execution, reflect the brief briefly and continue without redundant approval. A concept-only or options-only request stops at that deliverable.
 
-Read [design-craft.md](references/design-craft.md) before art direction or execution. Specify:
+## 4. Direct the visual system and run the pre-generation originality check
 
-- First, second, and third things the viewer should notice.
-- Composition, negative space, focal subject, crop, alignment, and spatial relationships.
-- Typography roles, exact copy, reading order, language support, and viewing size.
-- Palette roles and the reason for contrast and mood.
-- Perspective, lighting, materials, structural logic, and emotional intent where applicable.
-- A few distinctive details tied to the idea and constraints preserving identity.
+Specify reading order, composition and crop, type roles and exact copy, palette roles, image/line/material language, emotional intent, fixed assets, and meaningful distinctive details. Adapt density and rules to the audience. Clean, symmetric, minimal, textured, or exuberant work can all be appropriate.
 
-Choose visual density appropriate to the audience and medium; do not make minimalism the default. Give each dominant, supporting, and atmospheric element a role. Preserve expressive exaggeration, custom lettering, collage, or intentional roughness when they serve the concept. Permit symmetry, gradients, clean vectors, or restraint when appropriate. Replace “masterpiece, award-winning, ultra-detailed” with observable instructions. Do not manufacture randomness, dirt, or defects to simulate humanity.
+Apply ATM: observe the problem-solving mechanism, adapt the general principle, and transform it into a new concept and expression. Do not treat renamed, recolored, relettered, or multi-source copying as original. Check the planned concept/structure and asset-use basis before generation. Structural dependence on a reference requires a new foundation. Unknown asset permission requires avoiding reuse or obtaining the needed basis, not assuming public access means permission.
 
-## 5. Generate or construct in the appropriate medium
+Keep observation, interpretation, design-ethics assessment, and legal clearance distinct. Never remove a watermark or attribution to disguise provenance, imitate another brand's identity, certify copyright safety, or use a percentage-change rule.
 
-Check that purpose, main content, delivery medium, fixed assets, selected or delegated direction, and critical exclusions are sufficiently resolved. Reflect the narrowed brief briefly. A clear selection or existing authorization is enough to continue; do not request a second ceremonial approval. If a material contradiction or unknown would change the result, resolve that issue first. Preserve the user's ability to reopen the direction after viewing a result.
+## 5. Execute with the appropriate tools
 
-Use available image tools for imagery. For exact logos, long copy, small type, repeatable grids, or editable outputs, use an appropriate layout/vector/text tool when available. Separate imagery from typography when reliability requires it. Disclose unavailable capabilities; do not call a raster approximation an editable vector master.
+Use available imagery tools for images and layout/vector/text tools for precise type, grids, or editable files where needed. Write observable instructions rather than inflated quality adjectives. Use supported parameters only.
 
-Write the render brief using [work-records.md](references/work-records.md). Keep composition, intent, exact copy, and fixed constraints explicit. Use supported parameters only; do not apply provider-specific syntax universally.
+Preserve approved assets, copy, identity, palette, and expressive decisions. Prefer controlled edits when they preserve good work. Honor host image-delivery rules; automatic display may precede inspection. Never promise hidden pre-delivery QA that the host cannot provide.
 
-Preserve approved identity, palette, copy, and geometry during revisions. Inspect the result before identifying failures. Correct specific defects, preserving approved work when controlled editing is possible.
+## 6. Critique the actual result and run the post-generation originality check
 
-## 6. Audit the artifact and revise
+Inspect each intended deliverable at available overview, intended-use, and native-detail scales. Evaluate brief fit, idea, character, composition, type, color, detail consistency, production suitability, and reference resemblance separately. Name observed issues and locations; do not infer visual findings from a prompt or tool description.
 
-Read [visual-audit.md](references/visual-audit.md) for every rendered deliverable. Audit each candidate intended for delivery and repeat affected checks on the final revision. Inspect at intended use size, small preview, and native detail where supported. Record evidence.
+Compare the actual result to accessible references for concept/expression dependence. A pre-generation review does not establish a post-render pass. If required references or images cannot be inspected, report the relevant check as NOT VERIFIED. A clean review is limited to inspected material, not proof of absolute originality.
 
-Use `PASS`, `REVISE`, or `NOT VERIFIED`. Never infer a visual pass from a good prompt, a generator's description, or file dimensions. Do not claim pixel-level checks without native-resolution access and suitable tools. If the host displays images automatically, audit afterward as permitted; do not promise an unseen inspection that the host cannot provide.
+Use PASS, REVISE, or NOT VERIFIED per check. Resolve blockers and unaccepted major issues before calling the work final. For excessive resemblance, change the concept or structure rather than cosmetic details. For execution defects, preserve direction and fix the smallest relevant region. Default to two targeted correction passes within available budget; if unresolved, label the result as draft with specific remaining issues. Do not loop indefinitely.
 
-Fix blockers before calling a result final. Make up to two targeted correction passes by default, within available tools and budget, unless the user sets another limit. If blockers remain or inspection is impossible, deliver a labeled draft with unresolved issues. Do not loop indefinitely or fabricate a pass. Respect requests to stop.
+## 7. Deliver and learn within authorization
 
-Audit expressive character separately from functional defects. Protect the chosen visual language while correcting unreadable required information, accidental collisions, and inconsistent rendering. Do not erase intentional grain, crop, distortion, or type variation merely to obtain uniform polish.
+Deliver the requested artifact or prompt with a short rationale, audit scope, and material limitations. Keep full working records available without forcing them on the user. A technical pass does not override a user's taste rejection.
 
-## 7. Deliver and improve honestly
+Separate concept review, visual inspection, production verification, originality review, and rights status. Do not call a result production-ready or cleared unless the relevant evidence supports that claim.
 
-Provide the artifact or prompt, a short explanation of the central concept, and a brief audit status with material limitations. Show the full checklist only when useful or requested. Respect host delivery rules.
-
-Distinguish generated concept, inspected image, and production-ready file. Claim production readiness only when relevant size, copy, export, and medium-specific checks were verified.
-
-When improvement is requested, record the observed defect, supported cause, targeted change, and evidence from the next result. Generalize reusable lessons; keep dated observations separate. Carry feedback within the project; persist it across projects only with authorization. Never claim autonomous permanent learning or universal compatibility.
+Use feedback to improve the current project. Persist preferences, publish client work, update skills, or schedule research only when authorized. Do not claim model retraining, autonomous permanent memory, unlimited knowledge, universal compatibility, or proven quality gains from text-only tests.

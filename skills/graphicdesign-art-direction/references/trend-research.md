@@ -1,27 +1,36 @@
-# Context-aware trend research
+# Context-aware design discovery
 
-## Define freshness
+## Frame a bounded search
 
-Define the medium, audience, region, industry, and relevant time window. Use the actual research date. An enduring principle does not need to be renamed a trend. A current claim needs current evidence.
+Define medium, audience, region, industry, time window, and the decision that research should change. Establish a small comparison set of relevant work before calling an approach common or underused. Record search queries, source types, dates, and sampling limits. Search ranking is not a prevalence survey.
 
-## Gather evidence
+Seek independent designers and studios, local visual culture, historical work, experimental publishing, photography, architecture, music, natural structures, and relevant everyday practices. Start with the domain, then deliberately look beyond its most repeated imagery. Verify actual work and attribution; do not fabricate projects or label a creator human-made from appearance.
 
-When browsing is available, look for recent real projects, campaign launches, studio case studies, design publications, and platform examples relevant to the brief. Read sources instead of inferring findings from titles. Prefer dated project evidence; treat trend reports as interpretation. Separate sponsored promotion, vendor predictions, and observed work.
+## Distinguish discovery claims
 
-Before describing a pattern as a trend, seek at least three independent examples across at least two independent publishers or creators within the declared window. These are research heuristics, not statistical proof. Reposts of one campaign count as one example. With sparse evidence, call it an emerging reference or isolated example rather than an established trend.
+| Claim | Needed basis | Careful alternative if insufficient |
+| --- | --- | --- |
+| Popular/current trend | Independent dated examples within a stated context/window | Observed recurring approach in this sample |
+| Emerging direction | Dated early examples and evidence of recent uptake; distinguish prediction from adoption | Emerging reference worth testing |
+| Timeless approach | Context for a recurring principle across periods; no current-popularity claim | Principle-led direction |
+| Relatively underexplored | Defined comparison set and explicit absence/low occurrence within it, with sampling limits | Less represented in the sampled examples |
+| Underrated | Evidence about recognition/value, not just low search visibility | Potentially useful approach for this brief |
+| New/original | Cannot establish global novelty through a finite search | Independently developed proposal with stated comparisons |
 
-Record title, creator/publisher, direct URL, publication or project date when known, access date, observed properties, and relevance. Mark unknown dates. Access date alone does not prove recency. Cite sources near factual trend claims. Never fabricate URLs or projects.
+For a trend claim, seek at least three independent examples across at least two independent creators/publishers within the declared window as a minimum research heuristic, not statistical proof. Reposts of one campaign count once. Unknown project dates stay unknown. Publication/access dates are not interchangeable.
 
-## Adapt the mechanism
+Do not force unusualness. A familiar relevant solution may outperform a novel irrelevant one. With browsing unavailable, mark current/rarity claims NOT VERIFIED and continue with useful concept hypotheses.
 
-Identify what makes an observation useful: hierarchy, material juxtaposition, scale, palette, typographic rhythm, or another observable relationship. Explain its effect on this audience. Adapt the mechanism with original assets and a different composition.
+## Record and adapt
 
-Do not transplant a creator's identifiable complete composition or assume reference assets are licensed for reuse. Let brand and message outrank popularity. Reject trends that harm comprehension, conflict with identity, or make the design interchangeable with competitors.
+For each selected source, record title/creator, direct URL, known project/publication date, access date, inspected medium, observable mechanism, relevance, and limits. Use the originality ledger for source expression, transformations, and asset rights. Cite claims near the statement.
 
-## Handle missing access
+Translate a relationship: e.g. modular variation, a rhythm, a spatial transition, or a material contrast. Invent a new proposition and structural arrangement for the user's message. Do not collect fashionable surfaces as a recipe, trace distinctive layouts, or assume a public image is reusable.
 
-State that current trend status is not verified. Offer principle-led directions or analyze supplied references. Do not write “trending now,” “latest,” or a current-year trend list from memory. Do not block a useful timeless design because research is unavailable.
+Compare one straightforward and one exploratory route where useful. Stop when additional research no longer changes the choice; do not turn a short brief into an unbounded research project. Invite user direction when a real choice remains.
 
-## Maintain dated observations
+## Dated practice examples
 
-Treat research as a snapshot. Refresh when a brief requires freshness; create automatic monitoring only when requested. Retain project research only in authorized storage. Updating instructions or references does not change model weights.
+E16–E17 in the evidence base document studio-authored descriptions of a global motion identity and Indonesian experimental project descriptions. They demonstrate source discovery and context; neither is proof of rarity, independent authorship of every asset, or a license for reuse. A text case study is not a visual inspection of every frame.
+
+Keep source observations dated. Refresh when the task needs freshness; schedule monitoring or persist project research only with authorization.

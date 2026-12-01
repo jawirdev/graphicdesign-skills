@@ -58,3 +58,15 @@ An in-chat note is not permanent memory. Save only when authorized; exclude priv
 - Transferable decision, when to use it, and a counterexample where it would fail.
 - Protected expressive decisions; functional weaknesses to avoid transferring.
 - Different message/subject for any new exercise; no requirement to duplicate source assets or layout.
+
+## Originality and transformation record
+
+| Source ID / access | Learned mechanism | Excluded signature expression | New concept/structure | Rights/use basis | Pre-generation finding | Post-render finding |
+| --- | --- | --- | --- | --- | --- | --- |
+| Actual inspected reference, text-only description, or inaccessible source | General relationship, not copied ornament | Layout, lettering, unique character, or identity to avoid reproducing | Foundational transformation with reason | Inspiration only / documented asset basis / unknown | PASS / REVISE / NOT VERIFIED with scope | Separate actual-artifact comparison; unavailable stays NOT VERIFIED |
+
+Record source URLs/attachment IDs and dates, uncertainty, and any corrective redesign. Never replace this with a similarity percentage or promise of clearance.
+
+## Low-burden decision record
+
+Keep only the current communication goal, protected user inputs, accepted/rejected attributes, material assumptions, unresolved questions, chosen/delegated direction, and next deliverable. Link detailed research rather than repeating it in every message. In benchmarks, record actual question turns and requested decisions separately from generated revisions; do not invent user effort from answer length.

@@ -46,3 +46,7 @@ Do not celebrate every flaw as intention. Retain uncertainty when the original b
 Build several concept families rather than a universal recipe. Derive a fresh exercise with a different message, subject, and arrangement; preserve a relationship or strategy, not the source's identifiable full composition. Do not require copying logos, characters, names, or commercial claims. Use source assets in new deliverables only when authorized and suitable for the task.
 
 Keep the original images private unless their publication is authorized. Save general observations and traceable textual notes when the user authorizes skill improvement. For the first user-supplied corpus, the project study and filename manifest are in `studies/samplelearn-01.md` and `studies/samplelearn-01-manifest.json` at the repository root; these notes are dated observations, not live trend research or universal rules. Hosts installing only this skill folder do not need that study to run this protocol.
+
+## Mandatory transformation checkpoint
+
+Use [originality-ethics.md](originality-ethics.md) to distinguish learning a principle from reproducing distinctive expression. Record source relationships explicitly. Do not make “a different subject and palette” the whole transformation argument: inspect the reading path, silhouette arrangement, lettering, framing, and unique details together. Run a plan review before generation and a separate actual-output comparison afterward. Treat uncertainty as uncertainty.

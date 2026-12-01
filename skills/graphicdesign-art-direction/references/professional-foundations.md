@@ -37,3 +37,22 @@ For print, use the printer's physical size, safe area, bleed, color/output profi
 Keep four questions separate: does it fulfill the brief, communicate clearly, execute its chosen visual language well, and make distinctive relevant decisions? A user's aesthetic preference can differ from technical compliance. Resolve conflicts rather than hide them in one arbitrary score.
 
 Use E06–E09 to understand research limits and possible risks such as fixation, attribution bias, and reduced diversity. The operational safeguards here—distinct alternatives, a genuine rejection option, targeted revisions, and blind comparison—remain hypotheses until evaluated on actual design outcomes.
+
+## Extend beyond a single poster genre
+
+The following are task-routing questions and professional working heuristics, not universal empirical laws. Research unfamiliar conventions and document tradeoffs before treating them as requirements.
+
+| Domain | Operational question | Evidence to check |
+| --- | --- | --- |
+| Semantics and semiotics | What is literally shown, what might it imply, and what audience knowledge does that interpretation require? | Cultural context; alternative interpretations; avoid asserted universal meanings |
+| Branding | Which stable attributes make the identity recognizable across touchpoints? | Supplied brand rules; name/mark permissions; distinctiveness from competitors |
+| Editorial | How do headline, navigation, image, caption, and body support a reading sequence? | Actual copy and page sequence; language and intended reading size |
+| Advertising | What proposition and action does the image support? | Real offer/claim; hierarchy; no invented endorsement or discount |
+| Illustration | What are the internal rules of anatomy, perspective, line, material, and emotion? | Actual references and renders; intentional stylization versus accidental defects |
+| Cultural/local design | Does the reference have specific lived meaning for this audience? | Verifiable source/context; user knowledge; avoid reducing a community to motifs |
+| Photography/compositing | Do viewpoint, light, cutout edges, contact, and color treatment cohere? | Actual assets at useful resolution; authorized reuse basis |
+| Digital/print adaptation | Which content and identity survive crop, scale, substrate, and export changes? | Destination and printer specifications; inspect actual exported variants |
+
+Break a convention intentionally by naming the communication benefit, information cost, and compensating design decision. Never relax exact mandatory facts or disguise rights problems as creative freedom. When skill knowledge is thin, route to focused research instead of claiming mastery.
+
+E13 is a verified book listing and publisher description, not a substitute for reading the book. Use its general process framing without attributing invented exercises or page quotations to its author.
