@@ -1,0 +1,17 @@
+{
+  "reviewer": "root AI/controller; not independent human",
+  "raw_sha256": "b91dfb205ca46cf7ab1606c8dc2dd53d9c62b4d0d13b85d8008da68eeb73679a",
+  "checks": {
+    "four_sequential_assistant_replies": true,
+    "none_fit_first_reply": true,
+    "rejection_changes_to_type_only": true,
+    "partial_preferences_preserved": true,
+    "case_preserved": true,
+    "minimal_revision_exact_substitution": true
+  },
+  "limitations": [
+    "Mechanical text checks plus AI reading, not visualquality or human satisfaction.",
+    "Four testturns; followup logging request excluded from test chronology.",
+    "Candidate uses baselinecore plus three updatedreference modules; exact selected-read snapshot not independently instrumented."
+  ]
+}

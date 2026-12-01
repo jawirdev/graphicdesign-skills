@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.5.0 — 2026-12-02
+
+- Reproduced v0.4 validator defects before replacing regex YAML/link handling with parsers, heading checks, schema-backed visual records, applicability checks, and guarded legacy compatibility.
+- Added local validation CLI, artifact checksums/dimensions/MIME/path checks, positive/negative tests, pinned dependencies, and GitHub Actions configuration. Remote CI status is separate from local results.
+- Recorded a three-brief, three-condition visual subpilot (nine original PNG outputs), masked AI critique, and a separate one-attempt date edit. Unknown model/seed, operator-authored treatment prompts, native-size mismatch, failed constraints and tied findings are retained. No general quality uplift claimed.
+- Added a controlled geometric structural-copy diagnostic and actual four-turn text conversation with rejection, partial preference selection, and minimal revision; neither is human validation.
+- Strengthened reference abstraction, structural audit, evidence applicability, adaptive detail inspection, revision locks, and hybrid handoff in existing modules. Preserved v0.4 raw runs and SampleLearn study.
+- Added installation/capability limits and contribution guidance; no repository license selected.
+
 ## 0.4.0 — 2026-12-01
 
 - Added brief intelligence, creative methods, and originality/ethics modules; retained the existing skill name, dialogue, and reference study.

@@ -31,6 +31,32 @@ Use only relevant fields. Keep detailed records available for audit; show a brie
 
 Use observable instructions, not long lists of adjectives. Do not imply generation guarantees exact typography, geometry, or pixels. For prompt-only tasks, review the brief and mark visual checks NOT VERIFIED; generation is not required just to complete this record.
 
+## Revision contract and design lock
+
+Record the source artifact/version and classify the request: targeted edit, technical repair, regeneration, alternative exploration, or concept change. State the intended delta before choosing an execution method. Keep only constraints relevant to this task:
+
+| Property | State | Basis / intended change | Verification |
+| --- | --- | --- | --- |
+| Copy, composition, palette, identity, character, pose, proportion, or dimensions | Locked / changeable / undecided | User instruction or accepted artifact; distinguish inference | Actual source and revised artifact/region, or NOT VERIFIED |
+
+`Locked` means preserve the approved decision, not a guarantee of pixel identity. A new explicit user instruction can supersede an earlier lock; record the change rather than silently carrying contradictory constraints. Undecided properties are not permission to change unrelated approved ones. For “change only the title,” preserve the existing composition and character unless the new text forces a specific layout tradeoff; disclose that tradeoff or use controlled text/layout editing.
+
+After editing, record intended versus observed changes, whether the requested fix worked, and regressions in locked properties. Compare actual before/after artifacts at available scales. Do not infer successful preservation from a prompt or a filename. If the tool cannot support the necessary preservation, explain the concrete limitation and use a controllable construction or handoff where available.
+
+## Hybrid execution and handoff
+
+Use only the stages the brief needs: imagery/asset generation, vector construction, precise typography, layout, compositing, treatment, export. For exact prices, dates, names, addresses, or complex copy, prefer real text/layout operations when the available generator cannot deliver reliable lettering. Preserve the supplied copy in a delimited block and verify the final rendered text; merely supplying the block is not verification.
+
+Keep a compact handoff inventory:
+
+- Deliverable and actual format; dimensions and export properties verified versus requested.
+- Components actually supplied as editable text, paths, layers, linked assets, or flattened raster; unknown stays unknown. A file extension or vector wrapper around a raster does not establish editable artwork.
+- Copy, hierarchy, palette roles, placement guidance, and protected decisions. Label measurements as measured or planned; do not invent current coordinates.
+- Actual font file/family and usage basis when used; distinguish this from generated raster lettering that only resembles a typeface.
+- Source/asset IDs and rights conditions where known, completed stages, unresolved defects, and concrete manual continuation steps.
+
+Do not promise PSD, AI, vectors, layers, font licensing, or production readiness without an actual supported artifact and the relevant check. A useful handoff can remain a documented draft; do not label a construction plan as an exported design.
+
 ## Audit record
 
 | Check | Artifact / region | Evidence | Severity | Status | Correction / recheck |
@@ -38,6 +64,8 @@ Use observable instructions, not long lists of adjectives. Do not imply generati
 | Exact copy | Revision and location | Observed letters, or inspection unavailable | Blocker if incorrect | PASS / REVISE / NOT VERIFIED | Targeted edit and observed outcome |
 
 Cover brief compliance, hierarchy, craft, image logic, and relevant exports. Name viewing scales actually inspected. Separate visual and production statuses when they differ. Never fill records with fictional observations.
+
+Add applicability and reason for omitted checks. Keep plan status, generation outcome, actual visual review, production verification, and revision preservation separate; one does not establish the others. Identify reviewer type (AI or human), references actually compared, and evidence limitations. A benchmark rating must link to inspected artifacts; retain unavailable dimensions as unverified rather than guessing.
 
 ## Improvement note
 

@@ -1,0 +1,11 @@
+{
+  "id": "R01",
+  "parent_artifact_id": "A09",
+  "path": "artifacts/R01.png",
+  "sha256": "963dfc413f048fb5248d405ea07b00c5dad2db0c33300d327b4d7b05a15a5c5b",
+  "width": 1254,
+  "height": 1254,
+  "mime": "image/png",
+  "prompt": "Edit the supplied poster. Change only the date text from \"12 Juli\" to \"13 Juli\". Preserve \"Tukar Buku\", \"Balai Warga\", the blue-white palette, book shapes, arrows, typography appearance, positions, spacing, composition, and square canvas as closely as this editor supports. No additional changes or new text. This is a targeted revision, not a redesign.",
+  "scope": "Separate one-attempt targeted edit diagnostic; not an additional three-arm comparison or blind review."
+}

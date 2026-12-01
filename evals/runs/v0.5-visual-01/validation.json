@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-02",
+  "baseline": "0bfa5f8484b0608b696b84a1b068a3ec72f945d4",
+  "local_runtime": "v24.22.3",
+  "npm_ci": "passed",
+  "npm_run_check": {
+    "exit_code": 0,
+    "tests": 52,
+    "passed": 52,
+    "failed": 0,
+    "run_records": 2,
+    "visual_manifest_artifacts": 9
+  },
+  "extra_diagnostic_hash_checks": [
+    "evals/runs/v0.5-visual-01/artifacts/R01.png",
+    "evals/runs/v0.5-originality-01/restructured.png",
+    "evals/runs/v0.5-originality-01/source.png",
+    "evals/runs/v0.5-originality-01/cosmetic.png"
+  ],
+  "historical_v04_runs_and_studies": "unchanged vs baseline",
+  "original_ai_critic_hash_preserved": true,
+  "four_turn_final_revision_exact_substitution": true,
+  "git_diff_check": "passed",
+  "remote_ci": "configured_not_observed",
+  "known_warnings": [
+    "Repository reuse license not selected",
+    "Exact server model/version and generation seeds unavailable",
+    "Legacy v0.4 null applicability remains archival"
+  ],
+  "no_claims": [
+    "General image quality uplift",
+    "Human validation",
+    "Universal compatibility",
+    "Legal clearance",
+    "Pixel-perfect revision"
+  ],
+  "source_snapshot": {
+    "skills/graphicdesign-art-direction/SKILL.md": "2a620bd3ba585c03033e47cab1aba268bbe5a4a92cbffe43542e04828de80d65",
+    "skills/graphicdesign-art-direction/references/originality-ethics.md": "765d8ee3b618665088b1440c5df889d9f9c13d69ce93aaaf657318bc569226ba",
+    "skills/graphicdesign-art-direction/references/visual-audit.md": "0beb96020e9a5488eb9174bd02c4ea23b371fcf5fc56a376b7666293fa9a7a31",
+    "skills/graphicdesign-art-direction/references/work-records.md": "ea19fc64d840ec470967fd3df404756633f48b44d1037c2abfb6065ae4806fed",
+    "evals/validate.mjs": "7fdbea6e2a03accd459037f6cfbde1191470d3eb512a861aea44a74da5925db8",
+    "evals/schemas/visual-run.schema.json": "f9887b97c4c77da6799ecd9171f077b17d184e7365393baf96303ea13c7287b7"
+  }
+}

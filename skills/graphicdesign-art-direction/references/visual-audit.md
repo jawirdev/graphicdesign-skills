@@ -16,6 +16,20 @@ Use locations such as “lower-right CTA”; use measured coordinates only when 
 
 Inspect production properties in the actual export separately. A preview cannot establish vector editability, color profile, bleed, or file integrity.
 
+## Select checks by applicability
+
+Choose checks from the brief, medium, actual artifact, and approved expressive decisions. Record applicability before judging quality. `N/A` means a check is irrelevant, with a reason; it is not a pass. An applicable check lacking evidence is `NOT VERIFIED`. A missing required element is a defect, not a reason to declare its check inapplicable.
+
+| Trigger | Inspect when applicable | Counterexample / boundary |
+| --- | --- | --- |
+| Required copy or expressive type | Actual spelling/numbers, line grouping, counters, spacing, baseline, readability at use size | Raster letters do not establish an installed font, license, or editable text |
+| Competing or touching forms | Visual mass, reading path, local contrast, tangencies, crop, negative-space relationships | Deliberate overlap or edge tension can support the message; do not impose equal margins |
+| Linework or geometric language | Stroke roles, joins, endings, curves, silhouette, consistency within the chosen language | Intentional varied strokes need not be uniform |
+| Composited or dimensional imagery | Edge halos, clipping, scale, perspective, contact, light/shadow/material consistency where that logic applies | Flat vector or surreal work need not obey photographic lighting; inspect its own rules |
+| Delivery specification | Actual dimensions, format, transparency, resolution and relevant print/export properties | A clean preview cannot prove bleed, profile, layers, or vector paths |
+
+Use native-detail inspection on high-risk regions such as mandatory copy, complex overlaps, cutout boundaries, and small essential symbols. Record which regions and scales were available; sampled inspection cannot support an “every pixel checked” claim. A surface that looks smooth is not evidence of correct geometry or production readiness.
+
 ## Prioritize findings
 
 | Severity | Examples | Action |
@@ -36,6 +50,8 @@ Before correcting expressive departures, record the protected decisions: deliber
 
 Keep per-check statuses when capabilities differ. A visually inspected image may still have unverified production properties. A passing brief review cannot establish a visual pass.
 
+Keep operational statuses separate from benchmark ratings. A benchmark may use `rated`, `not_applicable`, or `not_verified` to describe evidence availability; `rated` is not a quality pass. Never fill an unobserved dimension with a favorable score. Compare actual images for visual findings, source files for editability, and supplied requirements for compliance.
+
 ## Correct and recheck
 
 1. Preserve approved parts and fix the highest-severity issue first.
@@ -45,6 +61,8 @@ Keep per-check statuses when capabilities differ. A visually inspected image may
 5. If quality remains inadequate, explain the issue and provide a draft or concrete next step. Do not hide failure or generate indefinitely.
 
 Some host tools display images immediately. Audit after render when possible and identify corrections before calling the work final. If host rules prevent follow-up inspection or editing, report that limitation honestly.
+
+For precise edits, use the revision contract in [work-records.md](work-records.md). If a generator cannot reliably preserve protected content or exact copy, use available layout/compositing tools or provide a concrete manual handoff. A corrected prompt, proposed coordinate, or requested lock is a plan until the resulting artifact is inspected.
 
 ## Critic pass: idea, character, and reference dependence
 

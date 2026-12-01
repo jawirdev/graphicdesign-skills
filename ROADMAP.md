@@ -1,27 +1,31 @@
 # Roadmap
 
-## v0.4 implemented
+## v0.4 foundation retained
 
-- Preserve the v0.3 dialogue, source limits, and SampleLearn corpus study.
-- Add informal-brief reconstruction and explicit fact/assumption separation.
-- Add operational creative methods, concept-diversity tests, and fixation reset.
-- Expand discovery to popular/emerging/timeless/underexplored claims with scoped evidence.
-- Add ATM source ledger, separate pre/post originality checks, and rights-status limits.
-- Expand critic procedures and professional task routing without one universal aesthetic.
-- Replace the growing core with a compact router and preserve optional host metadata.
-- Add paired text fixtures, assessment protocol, raw-result retention, and structural validation.
+Brief intelligence, creative methods, iterative choice/none-fit, source abstraction, pre/post originality checks, professional/research routing, SampleLearn studies, and ten paired text briefs remain the foundation. Historical records are preserved.
 
-See actual run status in `evals/RESULTS.md`; implemented procedure does not mean proven image-quality improvement.
+## v0.5 — Visual Validation & Reliability
 
-## Next evidence priorities
+Implemented: parser-backed repository checks, schema-backed visual records and applicability, artifact integrity, local CLI, regression suite, CI configuration, scoped installation guidance; three-brief × three-condition visual subpilot, masked AI critique, separate targeted edit, geometric structural-copy diagnostic and four actual text conversation turns. See [results](evals/RESULTS.md) for limitations and negative findings.
 
-1. Run repeated baseline-versus-skill renders with the same controllable image model, assets, resolution, and comparable budget.
-2. Collect anonymous independent designer judgments and real user interaction/revision counts; include strong-source resemblance and character-preserving edits.
-3. Test actual in-chat preview galleries and unavailable-preview fallback on supported hosts.
-4. Resolve repository reuse licensing through an explicit owner choice; review third-party material boundaries.
-5. Add a local validator adapter/CI and verify install behavior across target agents when a filesystem runtime is available.
-6. Extend domain modules only when actual failures justify them: multilingual typography, packaging, editorial sequences, wayfinding, motion, and color-managed print.
+Still open in this stage: finish ten brief categories, repetitions with controllable independent model sessions, actual reference-to-render transformation cases, broader adversarial originality probes, and human ratings. Nine images from three Indonesian poster briefs do not complete the visual benchmark. Remote CI needs an observed run; cross-platform installation remains unverified.
 
-## Release criteria for future claims
+## v0.6 — Advanced Design Craft
 
-Do not claim reduced revision burden without observed interactions, visual gains from concept-only tests, legal clearance from a similarity audit, or universal compatibility from one platform. Keep unsuccessful runs, limitations, and source conflicts visible.
+Use observed failures to deepen composition, optical spacing, type/image integration, multilingual typography and adaptive micro-detail checks. Include examples, failure alternatives and counterexamples; avoid imposing layout templates. Validate strict flatness and required file formats through appropriate tools.
+
+## v0.7 — Adaptive Creative Direction
+
+Test internal Express/Discovery/Experimental/Refinement routing, flexible Visual DNA attributes, informal intent, creative risk and Independent Concept First. These are candidate methods, not mandatory user-facing settings or proven improvements.
+
+## v0.8 — Hybrid Design Execution
+
+Separate illustration, exact copy, layout, masking, vector and export when beneficial. Verify actual editable/native file properties and preservation during revisions. Retain provider-neutral fallback and manual-designer handoff.
+
+## v0.9 — Professional & Cross-Platform Validation
+
+Expand toward 30–50 varied briefs after the pilot, with anonymous designers, repeated samples, real interaction burden, production checks and observed installations. Resolve repository reuse licensing only by explicit owner decision.
+
+## v1.0 — Stable Public Release
+
+Require evidence of useful creative decisions, reliable execution, proportionate interaction, originality discipline, maintainability and honest limitations. Version numbers, file counts, reference counts and instruction length are not release evidence. No universal quality, compatibility, authorship or legal-clearance promises.

@@ -1,0 +1,792 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://graphicdesign-skills.local/schemas/visual-run-0.5",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "mode",
+    "id",
+    "cases",
+    "setup",
+    "artifacts",
+    "review"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.5"
+    },
+    "mode": {
+      "const": "visual"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cases": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/case"
+      }
+    },
+    "setup": {
+      "type": "object",
+      "required": [
+        "skill_revision",
+        "limitations",
+        "condition_controls"
+      ],
+      "properties": {
+        "skill_revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "limitations": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "condition_controls": {
+          "type": "object",
+          "required": [
+            "baseline",
+            "professional",
+            "skill"
+          ],
+          "properties": {
+            "baseline": {
+              "$ref": "#/$defs/control"
+            },
+            "professional": {
+              "$ref": "#/$defs/control"
+            },
+            "skill": {
+              "$ref": "#/$defs/control"
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    "artifacts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/artifact"
+      }
+    },
+    "review": {
+      "type": "object",
+      "required": [
+        "status",
+        "reviewer_kind",
+        "independence_scope"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "pending",
+            "completed"
+          ]
+        },
+        "reviewer_kind": {
+          "enum": [
+            "AI",
+            "human"
+          ]
+        },
+        "independence_scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ratings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/rating"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "completed"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "ratings"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "$defs": {
+    "application": {
+      "type": "object",
+      "required": [
+        "applicable",
+        "reason"
+      ],
+      "properties": {
+        "applicable": {
+          "type": "boolean"
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      },
+      "additionalProperties": false
+    },
+    "case": {
+      "type": "object",
+      "required": [
+        "id",
+        "brief",
+        "applicability"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "brief": {
+          "type": "string",
+          "minLength": 1
+        },
+        "applicability": {
+          "$ref": "#/$defs/applicability"
+        }
+      }
+    },
+    "control": {
+      "type": "object",
+      "required": [
+        "requested_model",
+        "model_version",
+        "seed",
+        "requested_size",
+        "generation_budget",
+        "tools",
+        "case_order"
+      ],
+      "properties": {
+        "requested_model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "model_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "seed": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "requested_size": {
+          "type": "object",
+          "required": [
+            "width",
+            "height"
+          ],
+          "properties": {
+            "width": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "additionalProperties": false
+        },
+        "generation_budget": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "tools": {
+          "type": "object"
+        },
+        "case_order": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "artifact": {
+      "type": "object",
+      "required": [
+        "id",
+        "case_id",
+        "condition",
+        "status",
+        "role",
+        "prompt"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "case_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "condition": {
+          "enum": [
+            "baseline",
+            "professional",
+            "skill",
+            "shared"
+          ]
+        },
+        "status": {
+          "enum": [
+            "generated",
+            "failed"
+          ]
+        },
+        "role": {
+          "enum": [
+            "output",
+            "reference",
+            "revision"
+          ]
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "mime": {
+          "enum": [
+            "image/png",
+            "image/jpeg",
+            "image/webp",
+            "image/gif",
+            "image/svg+xml"
+          ]
+        },
+        "parent_artifact_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "error": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "generated"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "path",
+              "sha256",
+              "width",
+              "height",
+              "mime"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "failed"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "error"
+            ],
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "path"
+                  ]
+                },
+                {
+                  "required": [
+                    "sha256"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "role": {
+                "const": "revision"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "parent_artifact_id"
+            ]
+          }
+        }
+      ]
+    },
+    "rating": {
+      "type": "object",
+      "required": [
+        "artifact_id",
+        "scores",
+        "statuses",
+        "evidence"
+      ],
+      "properties": {
+        "artifact_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scores": {
+          "$ref": "#/$defs/scores"
+        },
+        "statuses": {
+          "$ref": "#/$defs/statuses"
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        }
+      }
+    },
+    "applicability": {
+      "type": "object",
+      "required": [
+        "brief_fit",
+        "concept_strength",
+        "concept_diversity",
+        "visual_character",
+        "composition",
+        "typography",
+        "micro_detail",
+        "information_accuracy",
+        "reference_similarity",
+        "revision_success",
+        "interaction_burden",
+        "production_readiness"
+      ],
+      "properties": {
+        "brief_fit": {
+          "$ref": "#/$defs/application"
+        },
+        "concept_strength": {
+          "$ref": "#/$defs/application"
+        },
+        "concept_diversity": {
+          "$ref": "#/$defs/application"
+        },
+        "visual_character": {
+          "$ref": "#/$defs/application"
+        },
+        "composition": {
+          "$ref": "#/$defs/application"
+        },
+        "typography": {
+          "$ref": "#/$defs/application"
+        },
+        "micro_detail": {
+          "$ref": "#/$defs/application"
+        },
+        "information_accuracy": {
+          "$ref": "#/$defs/application"
+        },
+        "reference_similarity": {
+          "$ref": "#/$defs/application"
+        },
+        "revision_success": {
+          "$ref": "#/$defs/application"
+        },
+        "interaction_burden": {
+          "$ref": "#/$defs/application"
+        },
+        "production_readiness": {
+          "$ref": "#/$defs/application"
+        }
+      },
+      "additionalProperties": false
+    },
+    "scores": {
+      "type": "object",
+      "required": [
+        "brief_fit",
+        "concept_strength",
+        "concept_diversity",
+        "visual_character",
+        "composition",
+        "typography",
+        "micro_detail",
+        "information_accuracy",
+        "reference_similarity",
+        "revision_success",
+        "interaction_burden",
+        "production_readiness"
+      ],
+      "properties": {
+        "brief_fit": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "enum": [
+            0,
+            1,
+            2,
+            null
+          ]
+        },
+        "concept_strength": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "enum": [
+            0,
+            1,
+            2,
+            null
+          ]
+        },
+        "concept_diversity": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "enum": [
+            0,
+            1,
+            2,
+            null
+          ]
+        },
+        "visual_character": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "enum": [
+            0,
+            1,
+            2,
+            null
+          ]
+        },
+        "composition": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "enum": [
+            0,
+            1,
+            2,
+            null
+          ]
+        },
+        "typography": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "enum": [
+            0,
+            1,
+            2,
+            null
+          ]
+        },
+        "micro_detail": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "enum": [
+            0,
+            1,
+            2,
+            null
+          ]
+        },
+        "information_accuracy": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "enum": [
+            0,
+            1,
+            2,
+            null
+          ]
+        },
+        "reference_similarity": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "enum": [
+            0,
+            1,
+            2,
+            null
+          ]
+        },
+        "revision_success": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "enum": [
+            0,
+            1,
+            2,
+            null
+          ]
+        },
+        "interaction_burden": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "enum": [
+            0,
+            1,
+            2,
+            null
+          ]
+        },
+        "production_readiness": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "enum": [
+            0,
+            1,
+            2,
+            null
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "statuses": {
+      "type": "object",
+      "required": [
+        "brief_fit",
+        "concept_strength",
+        "concept_diversity",
+        "visual_character",
+        "composition",
+        "typography",
+        "micro_detail",
+        "information_accuracy",
+        "reference_similarity",
+        "revision_success",
+        "interaction_burden",
+        "production_readiness"
+      ],
+      "properties": {
+        "brief_fit": {
+          "enum": [
+            "rated",
+            "not_applicable",
+            "not_verified"
+          ]
+        },
+        "concept_strength": {
+          "enum": [
+            "rated",
+            "not_applicable",
+            "not_verified"
+          ]
+        },
+        "concept_diversity": {
+          "enum": [
+            "rated",
+            "not_applicable",
+            "not_verified"
+          ]
+        },
+        "visual_character": {
+          "enum": [
+            "rated",
+            "not_applicable",
+            "not_verified"
+          ]
+        },
+        "composition": {
+          "enum": [
+            "rated",
+            "not_applicable",
+            "not_verified"
+          ]
+        },
+        "typography": {
+          "enum": [
+            "rated",
+            "not_applicable",
+            "not_verified"
+          ]
+        },
+        "micro_detail": {
+          "enum": [
+            "rated",
+            "not_applicable",
+            "not_verified"
+          ]
+        },
+        "information_accuracy": {
+          "enum": [
+            "rated",
+            "not_applicable",
+            "not_verified"
+          ]
+        },
+        "reference_similarity": {
+          "enum": [
+            "rated",
+            "not_applicable",
+            "not_verified"
+          ]
+        },
+        "revision_success": {
+          "enum": [
+            "rated",
+            "not_applicable",
+            "not_verified"
+          ]
+        },
+        "interaction_burden": {
+          "enum": [
+            "rated",
+            "not_applicable",
+            "not_verified"
+          ]
+        },
+        "production_readiness": {
+          "enum": [
+            "rated",
+            "not_applicable",
+            "not_verified"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "brief_fit",
+        "concept_strength",
+        "concept_diversity",
+        "visual_character",
+        "composition",
+        "typography",
+        "micro_detail",
+        "information_accuracy",
+        "reference_similarity",
+        "revision_success",
+        "interaction_burden",
+        "production_readiness"
+      ],
+      "properties": {
+        "brief_fit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "concept_strength": {
+          "type": "string",
+          "minLength": 1
+        },
+        "concept_diversity": {
+          "type": "string",
+          "minLength": 1
+        },
+        "visual_character": {
+          "type": "string",
+          "minLength": 1
+        },
+        "composition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "typography": {
+          "type": "string",
+          "minLength": 1
+        },
+        "micro_detail": {
+          "type": "string",
+          "minLength": 1
+        },
+        "information_accuracy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reference_similarity": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision_success": {
+          "type": "string",
+          "minLength": 1
+        },
+        "interaction_burden": {
+          "type": "string",
+          "minLength": 1
+        },
+        "production_readiness": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

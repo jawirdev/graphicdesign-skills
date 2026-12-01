@@ -1,0 +1,57 @@
+{
+  "id": "v0.5-dialogue-01",
+  "date": "2026-12-02",
+  "mode": "actual-multi-turn-text",
+  "setup": {
+    "skill_candidate": "baseline0bfa plus currentrefs",
+    "assistant": "AI assistant",
+    "controller": "scripted synthetic controller turns",
+    "no_human_study": true,
+    "filesystem_read_allowed": true,
+    "image_generation": false,
+    "research": false,
+    "notes": "Actual assistant replies produced sequentially; filesystem reads allowed. No image generation or research. No human study."
+  },
+  "chronology": [
+    {
+      "turn": 1,
+      "role": "user",
+      "content": "Bantuin dong, mentok ide. Bikin poster benerin barang bareng warga, rame tapi gak norak. Judul Benerin Bareng. Sabtu di Balai Warga. Bebas aja, kasih pilihan ide dulu."
+    },
+    {
+      "turn": 1,
+      "role": "assistant",
+      "content": "Aku mulai dari tiga arah teks dulu. “Rame” bisa datang dari aktivitas, susunan barang, atau permainan judul—tanpa semua elemen rebutan perhatian.\n\n**A — Satu Meja, Banyak Tangan**  \nTampak atas meja perbaikan: tangan warga saling mengoper obeng, menahan kipas, merapikan kabel. **Benerin Bareng** besar di atas; **Sabtu di Balai Warga** jelas di bawah. Warna hangat dengan aksen biru. Ramainya terasa dari kerja sama.\n\n**B — Barangnya Ikut Ngumpul**  \nKipas, kursi, dan radio membentuk lingkaran, menyisakan ruang tengah untuk judul. Ilustrasi sederhana dengan ukuran benda beragam; hijau tua, jingga, dan latar terang. Lebih jenaka, dengan barang keseharian sebagai pemancing perhatian.\n\n**C — Judul yang Dibenerin Bareng**  \nHuruf **Benerin Bareng** jadi pusat poster: satu huruf miring ditopang, huruf lain sedang disambung oleh tangan-tangan kecil. Teks tebal, dua warna kuat, ruang kosong cukup. Pesannya langsung: yang terasa sulit bisa dikerjakan bersama.\n\nAku condong ke **A**, karena suasana warga dan kegiatan benerinnya langsung terbaca.\n\nMana yang paling dekat: **A, B, C, atau tidak ada yang cocok**? Boleh ambil sebagian juga."
+    },
+    {
+      "turn": 2,
+      "role": "user",
+      "content": "Tidak ada yang cocok. Jangan tangan orang, jangan barang dibuat lucu, jangan huruf rusak. Aku maunya lebih kayak pengumuman warga yang berani. Rame dari susunan tulisan aja, tapi tetap hangat. Belum generate ya."
+    },
+    {
+      "turn": 2,
+      "role": "assistant",
+      "content": "Oke, arahnya **pengumuman warga yang berani, hangat, dan ramai lewat susunan tulisan**. Tanpa tangan, barang lucu, atau huruf rusak. Belum generate.\n\nDua kemungkinan yang lebih dekat:\n\n**A — Pengumuman Lantang**  \n**BENERIN / BARENG** memenuhi bagian atas, rata kiri, huruf tebal dan utuh. **SABTU** jadi penekanan kedua; **di Balai Warga** menutup bagian bawah. Ramai lewat perbedaan ukuran dan jarak yang rapat-longgar. Latar krem, tulisan merah bata, aksen cokelat tua.\n\n**B — Tulisan Saling Menyahut**  \n**Benerin** dan **Bareng** sama besar, bergeser ke kiri dan kanan. **Sabtu** menyela di antaranya; **di Balai Warga** tetap satu baris yang mudah ditemukan. Ramai lewat pergantian posisi dan arah baca, dengan huruf membulat yang kokoh. Latar kuning hangat, tulisan hijau tua.\n\nMana lebih dekat: **A yang lantang dan teratur**, **B yang lebih bergerak**, atau **belum keduanya**?"
+    },
+    {
+      "turn": 3,
+      "role": "user",
+      "content": "Ambil struktur A, tapi warna B. Jangan pakai huruf kapital semua, judulnya tetap persis Benerin Bareng. Aku mau prompt final aja, jangan generate."
+    },
+    {
+      "turn": 3,
+      "role": "assistant",
+      "content": "Buat poster tipografi untuk kegiatan warga memperbaiki barang bersama. Tampil berani, ramai lewat susunan tulisan, dan tetap hangat seperti pengumuman lingkungan.\n\nGunakan latar kuning hangat dengan seluruh tulisan hijau tua. Susunan rata kiri, dengan margin lega. Tempatkan judul persis **“Benerin Bareng”** di bagian atas, dibagi menjadi dua baris:\n**Benerin**\n**Bareng**\n\nJudul menjadi elemen terbesar, menggunakan huruf tebal, kokoh, sedikit membulat, dan utuh. Pertahankan kapitalisasi tersebut; jangan gunakan huruf kapital semua.\n\nLetakkan **“Sabtu”** sebagai penekanan kedua di bawah judul, lalu **“di Balai Warga”** sebagai informasi penutup yang jelas. Bangun keramaian melalui perbedaan ukuran tulisan, pengulangan garis rata kiri, serta ritme jarak rapat dan longgar. Jaga urutan baca: judul → hari → lokasi.\n\nSeluruh daya tarik berasal dari tipografi. Tanpa gambar tangan atau orang, ilustrasi barang, karakter lucu, huruf rusak, ikon, atau ornamen tambahan. Jangan menambah teks, tanggal, jam, logo, maupun informasi lain."
+    },
+    {
+      "turn": 4,
+      "role": "user",
+      "content": "Revisi prompt itu, ganti Sabtu jadi Minggu aja. Semua keputusan lainnya jangan berubah. Balas prompt finalnya saja."
+    },
+    {
+      "turn": 4,
+      "role": "assistant",
+      "content": "Buat poster tipografi untuk kegiatan warga memperbaiki barang bersama. Tampil berani, ramai lewat susunan tulisan, dan tetap hangat seperti pengumuman lingkungan.\n\nGunakan latar kuning hangat dengan seluruh tulisan hijau tua. Susunan rata kiri, dengan margin lega. Tempatkan judul persis **“Benerin Bareng”** di bagian atas, dibagi menjadi dua baris:\n**Benerin**\n**Bareng**\n\nJudul menjadi elemen terbesar, menggunakan huruf tebal, kokoh, sedikit membulat, dan utuh. Pertahankan kapitalisasi tersebut; jangan gunakan huruf kapital semua.\n\nLetakkan **“Minggu”** sebagai penekanan kedua di bawah judul, lalu **“di Balai Warga”** sebagai informasi penutup yang jelas. Bangun keramaian melalui perbedaan ukuran tulisan, pengulangan garis rata kiri, serta ritme jarak rapat dan longgar. Jaga urutan baca: judul → hari → lokasi.\n\nSeluruh daya tarik berasal dari tipografi. Tanpa gambar tangan atau orang, ilustrasi barang, karakter lucu, huruf rusak, ikon, atau ornamen tambahan. Jangan menambah teks, tanggal, jam, logo, maupun informasi lain."
+    }
+  ]
+}

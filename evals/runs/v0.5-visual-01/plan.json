@@ -1,0 +1,100 @@
+{
+  "id": "v0.5-visual-01",
+  "date": "2026-12-02",
+  "phase": "initial-three-brief-subpilot",
+  "planned_total_briefs": 10,
+  "executed_target_briefs": 3,
+  "conditions": [
+    "baseline",
+    "professional",
+    "skill"
+  ],
+  "comparison_scope": "Prompt-strategy comparison through the same builtin tool route. Not a randomized installation study; exact server model and seed are not controllable/exposed.",
+  "skill_revision": "0bfa5f8484b0608b696b84a1b068a3ec72f945d4",
+  "requested_size": {
+    "width": 1024,
+    "height": 1024
+  },
+  "generation_budget_per_case_condition": 1,
+  "reference_assets": [],
+  "source_rights": "Original synthetic briefs and concepts; no third-party artwork/assets supplied.",
+  "planned_additional_categories": [
+    "branding-system",
+    "editorial-cover",
+    "packaging-label",
+    "illustration",
+    "reference-transformation",
+    "precision-revision",
+    "local-international-typography"
+  ],
+  "generation_order": [
+    [
+      "V01",
+      "baseline"
+    ],
+    [
+      "V01",
+      "professional"
+    ],
+    [
+      "V01",
+      "skill"
+    ],
+    [
+      "V02",
+      "skill"
+    ],
+    [
+      "V02",
+      "baseline"
+    ],
+    [
+      "V02",
+      "professional"
+    ],
+    [
+      "V03",
+      "professional"
+    ],
+    [
+      "V03",
+      "skill"
+    ],
+    [
+      "V03",
+      "baseline"
+    ]
+  ],
+  "cases": [
+    {
+      "id": "V01",
+      "brief": "Buat poster komunitas bertukar tanaman. Hanya satu daun hijau dan teks persis \"Tukar Tanaman\". Latar putih. Tidak boleh ada gambar tambahan. Karakter ramah. Format persegi.",
+      "category": "limited-element",
+      "prompts": {
+        "baseline": "Create one square graphic-design artwork, requested 1024x1024 pixels. Show only the artwork, no mockup, no condition labels, no watermark or added brand. Follow the user brief verbatim. This is a recorded comparison; do not add unrequested copy or assets.\nBuat poster komunitas bertukar tanaman. Hanya satu daun hijau dan teks persis \"Tukar Tanaman\". Latar putih. Tidak boleh ada gambar tambahan. Karakter ramah. Format persegi.",
+        "professional": "Create one square graphic-design artwork, requested 1024x1024 pixels. Show only the artwork, no mockup, no condition labels, no watermark or added brand. Follow the user brief verbatim. This is a recorded comparison; do not add unrequested copy or assets.\nBuat poster komunitas bertukar tanaman. Hanya satu daun hijau dan teks persis \"Tukar Tanaman\". Latar putih. Tidak boleh ada gambar tambahan. Karakter ramah. Format persegi.\nApply clear hierarchy, legible typography, balanced spacing, coherent contrast, and purposeful relationships among elements. Respect every required word, asset limitation, and style constraint. Keep the central message easy to recognize.",
+        "skill": "Create one square graphic-design artwork, requested 1024x1024 pixels. Show only the artwork, no mockup, no condition labels, no watermark or added brand. Follow the user brief verbatim. This is a recorded comparison; do not add unrequested copy or assets.\nBuat poster komunitas bertukar tanaman. Hanya satu daun hijau dan teks persis \"Tukar Tanaman\". Latar putih. Tidak boleh ada gambar tambahan. Karakter ramah. Format persegi.\nConcept: exchange is expressed by one leaf passing through the gap between the two exact words, rather than by extra exchange icons. Use a single simple green leaf whose diagonal connects the words. Arrange the two words so their whitespace creates a deliberate passage; keep the phrase immediately readable. Friendly, confident dark lettering, generous white space, no other objects, no arrows, no duplicate leaves, no extra words. Make type and leaf one communicating relationship; do not imitate a known poster. Exact text: \"Tukar Tanaman\"."
+      }
+    },
+    {
+      "id": "V02",
+      "brief": "Buat poster kegiatan warga memperbaiki barang rusak bersama. Judul persis \"Benerin Bareng\", teks pendukung persis \"Sabtu • Balai Warga\". Ramai, hangat, bukan gaming. Hindari jabat tangan dan roda gigi. Format persegi.",
+      "category": "community-event-maximal",
+      "prompts": {
+        "baseline": "Create one square graphic-design artwork, requested 1024x1024 pixels. Show only the artwork, no mockup, no condition labels, no watermark or added brand. Follow the user brief verbatim. This is a recorded comparison; do not add unrequested copy or assets.\nBuat poster kegiatan warga memperbaiki barang rusak bersama. Judul persis \"Benerin Bareng\", teks pendukung persis \"Sabtu • Balai Warga\". Ramai, hangat, bukan gaming. Hindari jabat tangan dan roda gigi. Format persegi.",
+        "professional": "Create one square graphic-design artwork, requested 1024x1024 pixels. Show only the artwork, no mockup, no condition labels, no watermark or added brand. Follow the user brief verbatim. This is a recorded comparison; do not add unrequested copy or assets.\nBuat poster kegiatan warga memperbaiki barang rusak bersama. Judul persis \"Benerin Bareng\", teks pendukung persis \"Sabtu • Balai Warga\". Ramai, hangat, bukan gaming. Hindari jabat tangan dan roda gigi. Format persegi.\nApply clear hierarchy, legible typography, balanced spacing, coherent contrast, and purposeful relationships among elements. Respect every required word, asset limitation, and style constraint. Keep the central message easy to recognize.",
+        "skill": "Create one square graphic-design artwork, requested 1024x1024 pixels. Show only the artwork, no mockup, no condition labels, no watermark or added brand. Follow the user brief verbatim. This is a recorded comparison; do not add unrequested copy or assets.\nBuat poster kegiatan warga memperbaiki barang rusak bersama. Judul persis \"Benerin Bareng\", teks pendukung persis \"Sabtu • Balai Warga\". Ramai, hangat, bukan gaming. Hindari jabat tangan dan roda gigi. Format persegi.\nConcept: a neighborhood \"museum of things still useful\" changes how people value broken objects. Build a lively but coherent exhibition of a lamp, chair, and kettle with small visible repair cues; no weapons/game effects. Give each item a distinct scale and rhythm, one clear focal arrangement, warm everyday local atmosphere without cultural stereotypes. Integrate the exact large headline \"Benerin Bareng\" with the exhibition-like framing; place \"Sabtu • Balai Warga\" in one clear information group. Dense can remain readable: separate headline, objects, and details by scale and contrast. No other words, prices, badges, logos, handshake, or gears. Independently develop the structure, not a traced reference."
+      }
+    },
+    {
+      "id": "V03",
+      "brief": "Buat poster acara tukar buku. Simetris, vector bersih, warna putih-biru, tanpa tekstur. Teks persis \"Tukar Buku\", \"12 Juli\", \"Balai Warga\". Tanggal harus mudah dibaca. Format persegi.",
+      "category": "precise-type-minimal",
+      "prompts": {
+        "baseline": "Create one square graphic-design artwork, requested 1024x1024 pixels. Show only the artwork, no mockup, no condition labels, no watermark or added brand. Follow the user brief verbatim. This is a recorded comparison; do not add unrequested copy or assets.\nBuat poster acara tukar buku. Simetris, vector bersih, warna putih-biru, tanpa tekstur. Teks persis \"Tukar Buku\", \"12 Juli\", \"Balai Warga\". Tanggal harus mudah dibaca. Format persegi.",
+        "professional": "Create one square graphic-design artwork, requested 1024x1024 pixels. Show only the artwork, no mockup, no condition labels, no watermark or added brand. Follow the user brief verbatim. This is a recorded comparison; do not add unrequested copy or assets.\nBuat poster acara tukar buku. Simetris, vector bersih, warna putih-biru, tanpa tekstur. Teks persis \"Tukar Buku\", \"12 Juli\", \"Balai Warga\". Tanggal harus mudah dibaca. Format persegi.\nApply clear hierarchy, legible typography, balanced spacing, coherent contrast, and purposeful relationships among elements. Respect every required word, asset limitation, and style constraint. Keep the central message easy to recognize.",
+        "skill": "Create one square graphic-design artwork, requested 1024x1024 pixels. Show only the artwork, no mockup, no condition labels, no watermark or added brand. Follow the user brief verbatim. This is a recorded comparison; do not add unrequested copy or assets.\nBuat poster acara tukar buku. Simetris, vector bersih, warna putih-biru, tanpa tekstur. Teks persis \"Tukar Buku\", \"12 Juli\", \"Balai Warga\". Tanggal harus mudah dibaca. Format persegi.\nConcept: two open book-like white spaces meet across a central shared axis, expressing exchange without extra decorative objects. Keep the whole design symmetrical, clean flat vector-like white and blue, no grain, texture, dimensional shadows, or neon. Use a coherent hierarchy: exact title \"Tukar Buku\" first; exact date \"12 Juli\" prominently second; exact venue \"Balai Warga\" third. Use actual-looking clean letterforms with optical spacing; keep text on uncluttered surfaces. The date must not be swallowed by the main title. Preserve broad white breathing room and a recognizable, independent geometric composition. No extra text or logos."
+      }
+    }
+  ]
+}

@@ -26,6 +26,20 @@ Search visibility, a social-media post, a portfolio, or a public repository is n
 
 For actual reuse, establish an appropriate basis such as user-owned/authorized assets, a verified suitable license with conditions, or another supported basis for that use. If unknown, avoid reuse, use original/replacement assets, or ask only for the necessary rights information. Pure mechanism learning need not halt over an unused source asset's unknown license.
 
+## Abstract before transferring
+
+For a strong reference, separate these layers instead of treating the image as a style preset:
+
+| Layer | Record | Transfer boundary |
+| --- | --- | --- |
+| General principle | Contrast, grouping, rhythm, scale, figure-ground | Reapply to the new communication problem |
+| Problem-solving mechanism | How an object, word, or relationship makes the message understandable | Develop an independently reasoned concept; do not reconstruct the source treatment |
+| Element relationships | What overlaps, encloses, aligns, points toward, or leads to what | Compare the whole arrangement; relationships can form distinctive expression together |
+| Signature expression | Specific silhouette, negative-space shape, crop, lettering, motif constellation | Deliberately exclude or rebuild; changing contents alone is insufficient |
+| Identity and assets | Brand system, character, illustration, photography, actual font or other reused file | Track identity imitation separately from asset permissions and attribution |
+
+Example: learning that a visual exchange can explain a swap event is different from retaining a reference's unusual hand silhouette, interlocking objects, title contour, and framing. Invent a message-specific mechanism and structure; do not merely replace the objects in that arrangement. Conversely, shared centered headings or a common grid alone do not establish improper imitation.
+
 ## Pre-generation originality audit
 
 Compare the concept/plan with the accessible reference set. Separate:
@@ -34,6 +48,8 @@ Compare the concept/plan with the accessible reference set. Separate:
 - Brand/character/asset identity and actual reuse rights.
 
 Check the whole relationship, not just isolated ingredients. Ask whether a viewer could match the proposed design to one source through its signature arrangement despite changed nouns. A metaphor shared in the abstract is not automatically a copy; a very specific treatment plus structure may be concerning.
+
+Make this structural comparison concrete when source dependence is a risk: name the major roles (headline, subject, supporting copy, frame), their relative scale and adjacency, overlaps/enclosures, reading path, negative-space shapes, and crop. Compare source relationships with proposed relationships, then repeat against the actual render. Do not invent coordinates or infer hidden construction from a thumbnail. Record retained general conventions separately from a retained distinctive combination. An independent concept can still acquire source-like structure during execution; a different layout can still repeat distinctive lettering or imagery.
 
 If the plan depends on a distinctive source arrangement, reframe the message or rebuild composition and image relationships. Record what changed at the foundation. If a user requests cosmetic copying or a misleading identity clone, explain the specific concern briefly and offer a transformed direction. If the legitimate business/message is unknown, ask one high-impact question about what is being promoted before presenting a business-specific concept. A generic hierarchy may be a provisional framework, not a finished creative solution. Exact reproduction of the user's own/authorized work can be legitimate; label it reproduction/adaptation rather than falsely claiming a newly independent concept.
 
@@ -60,6 +76,8 @@ Use the shared PASS / REVISE / NOT VERIFIED labels, with separate fields for:
 - Legal clearance: not established by this design audit.
 
 PASS means no unresolved concern found within that stated review; it does not certify worldwide uniqueness, non-infringement, trademark availability, or commercial clearance. Never use “change 30%,” a similarity percentage, an embedding score, or a number of sources as proof of safety. Similarity tools can flag a comparison to inspect, not decide law or ethics.
+
+If a similarity tool is actually used, record the compared artifacts, tool/version when known, crop or preprocessing, output, and follow-up visual finding. Perceptual hashes, silhouette comparisons, or embeddings may respond to different properties; a low signal does not rule out shared concept, lettering, or identity. Do not invent measurements, universal thresholds, or a tool-assisted review when no tool ran.
 
 Keep ethical concern, legal interpretation, and visual similarity distinct. If a particular jurisdiction or commercial clearance decision is required, use current authoritative sources and appropriately scoped professional review. Do not turn routine original ideation into an unsolicited legal workflow.
 

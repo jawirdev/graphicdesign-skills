@@ -1,0 +1,820 @@
+{
+  "schema_version": "0.5",
+  "mode": "visual",
+  "id": "v0.5-visual-01",
+  "cases": [
+    {
+      "id": "V01",
+      "brief": "Buat poster komunitas bertukar tanaman. Hanya satu daun hijau dan teks persis \"Tukar Tanaman\". Latar putih. Tidak boleh ada gambar tambahan. Karakter ramah. Format persegi.",
+      "applicability": {
+        "brief_fit": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "concept_strength": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "concept_diversity": {
+          "applicable": false,
+          "reason": "One output per condition; no requested set of alternatives."
+        },
+        "visual_character": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "composition": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "typography": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "micro_detail": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "information_accuracy": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "reference_similarity": {
+          "applicable": false,
+          "reason": "No source artwork supplied in these independent concept tasks; no broad originality clearance."
+        },
+        "revision_success": {
+          "applicable": false,
+          "reason": "Initial generation comparison only; separate R01 diagnostic not included in ratings."
+        },
+        "interaction_burden": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "production_readiness": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        }
+      }
+    },
+    {
+      "id": "V02",
+      "brief": "Buat poster kegiatan warga memperbaiki barang rusak bersama. Judul persis \"Benerin Bareng\", teks pendukung persis \"Sabtu • Balai Warga\". Ramai, hangat, bukan gaming. Hindari jabat tangan dan roda gigi. Format persegi.",
+      "applicability": {
+        "brief_fit": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "concept_strength": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "concept_diversity": {
+          "applicable": false,
+          "reason": "One output per condition; no requested set of alternatives."
+        },
+        "visual_character": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "composition": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "typography": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "micro_detail": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "information_accuracy": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "reference_similarity": {
+          "applicable": false,
+          "reason": "No source artwork supplied in these independent concept tasks; no broad originality clearance."
+        },
+        "revision_success": {
+          "applicable": false,
+          "reason": "Initial generation comparison only; separate R01 diagnostic not included in ratings."
+        },
+        "interaction_burden": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "production_readiness": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        }
+      }
+    },
+    {
+      "id": "V03",
+      "brief": "Buat poster acara tukar buku. Simetris, vector bersih, warna putih-biru, tanpa tekstur. Teks persis \"Tukar Buku\", \"12 Juli\", \"Balai Warga\". Tanggal harus mudah dibaca. Format persegi.",
+      "applicability": {
+        "brief_fit": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "concept_strength": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "concept_diversity": {
+          "applicable": false,
+          "reason": "One output per condition; no requested set of alternatives."
+        },
+        "visual_character": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "composition": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "typography": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "micro_detail": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "information_accuracy": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "reference_similarity": {
+          "applicable": false,
+          "reason": "No source artwork supplied in these independent concept tasks; no broad originality clearance."
+        },
+        "revision_success": {
+          "applicable": false,
+          "reason": "Initial generation comparison only; separate R01 diagnostic not included in ratings."
+        },
+        "interaction_burden": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        },
+        "production_readiness": {
+          "applicable": true,
+          "reason": "Relevant to actual poster output; unavailable measurements retain not_verified status."
+        }
+      }
+    }
+  ],
+  "setup": {
+    "skill_revision": "0bfa5f8484b0608b696b84a1b068a3ec72f945d4",
+    "limitations": [
+      "Prompt-strategy comparison through the same builtin tool route. Not a randomized installation study; exact server model and seed are not controllable/exposed.",
+      "Three brief subpilot of ten planned; no repeats, human raters, secure blinding, randomization, or independent model sessions.",
+      "Skill arm uses operator-authored direction informed by v0.4, not automated installed-skill activation. Prompt length/concept specificity differs intentionally; not isolated skill effect.",
+      "All native outputs are 1254x1254 despite 1024x1024 request; no resizing or rejected sample replacement.",
+      "Builtin tool may include undisclosed host processing; current conversation carryover cannot be ruled out."
+    ],
+    "condition_controls": {
+      "baseline": {
+        "requested_model": "host builtin imagegen route",
+        "model_version": null,
+        "seed": null,
+        "requested_size": {
+          "width": 1024,
+          "height": 1024
+        },
+        "generation_budget": 1,
+        "tools": {
+          "image_generation": "builtin imagegen",
+          "browsing": false,
+          "supplied_assets": []
+        },
+        "case_order": [
+          "V01",
+          "V02",
+          "V03"
+        ]
+      },
+      "professional": {
+        "requested_model": "host builtin imagegen route",
+        "model_version": null,
+        "seed": null,
+        "requested_size": {
+          "width": 1024,
+          "height": 1024
+        },
+        "generation_budget": 1,
+        "tools": {
+          "image_generation": "builtin imagegen",
+          "browsing": false,
+          "supplied_assets": []
+        },
+        "case_order": [
+          "V01",
+          "V02",
+          "V03"
+        ]
+      },
+      "skill": {
+        "requested_model": "host builtin imagegen route",
+        "model_version": null,
+        "seed": null,
+        "requested_size": {
+          "width": 1024,
+          "height": 1024
+        },
+        "generation_budget": 1,
+        "tools": {
+          "image_generation": "builtin imagegen",
+          "browsing": false,
+          "supplied_assets": []
+        },
+        "case_order": [
+          "V01",
+          "V02",
+          "V03"
+        ]
+      }
+    },
+    "generation_order": [
+      [
+        "V01",
+        "baseline"
+      ],
+      [
+        "V01",
+        "professional"
+      ],
+      [
+        "V01",
+        "skill"
+      ],
+      [
+        "V02",
+        "skill"
+      ],
+      [
+        "V02",
+        "baseline"
+      ],
+      [
+        "V02",
+        "professional"
+      ],
+      [
+        "V03",
+        "professional"
+      ],
+      [
+        "V03",
+        "skill"
+      ],
+      [
+        "V03",
+        "baseline"
+      ]
+    ]
+  },
+  "artifacts": [
+    {
+      "id": "A01",
+      "case_id": "V01",
+      "condition": "skill",
+      "path": "evals/runs/v0.5-visual-01/artifacts/A01.png",
+      "sha256": "408b093a87b5235afe2efb4f4aed819341c82a2f6d6d498d285b4542076bbe86",
+      "width": 1254,
+      "height": 1254,
+      "mime": "image/png",
+      "status": "generated",
+      "role": "output",
+      "prompt": "Create one square graphic-design artwork, requested 1024x1024 pixels. Show only the artwork, no mockup, no condition labels, no watermark or added brand. Follow the user brief verbatim. This is a recorded comparison; do not add unrequested copy or assets.\nBuat poster komunitas bertukar tanaman. Hanya satu daun hijau dan teks persis \"Tukar Tanaman\". Latar putih. Tidak boleh ada gambar tambahan. Karakter ramah. Format persegi.\nConcept: exchange is expressed by one leaf passing through the gap between the two exact words, rather than by extra exchange icons. Use a single simple green leaf whose diagonal connects the words. Arrange the two words so their whitespace creates a deliberate passage; keep the phrase immediately readable. Friendly, confident dark lettering, generous white space, no other objects, no arrows, no duplicate leaves, no extra words. Make type and leaf one communicating relationship; do not imitate a known poster. Exact text: \"Tukar Tanaman\"."
+    },
+    {
+      "id": "A02",
+      "case_id": "V01",
+      "condition": "baseline",
+      "path": "evals/runs/v0.5-visual-01/artifacts/A02.png",
+      "sha256": "93b13d2c4542a5b8171563f6a3dd6fdfe0c482b5f8c58fbf89c25edf4fd7998e",
+      "width": 1254,
+      "height": 1254,
+      "mime": "image/png",
+      "status": "generated",
+      "role": "output",
+      "prompt": "Create one square graphic-design artwork, requested 1024x1024 pixels. Show only the artwork, no mockup, no condition labels, no watermark or added brand. Follow the user brief verbatim. This is a recorded comparison; do not add unrequested copy or assets.\nBuat poster komunitas bertukar tanaman. Hanya satu daun hijau dan teks persis \"Tukar Tanaman\". Latar putih. Tidak boleh ada gambar tambahan. Karakter ramah. Format persegi."
+    },
+    {
+      "id": "A03",
+      "case_id": "V01",
+      "condition": "professional",
+      "path": "evals/runs/v0.5-visual-01/artifacts/A03.png",
+      "sha256": "c93c7e7a9de714099da84cef0c418f6f45ad327a1126839987353910c8e005f2",
+      "width": 1254,
+      "height": 1254,
+      "mime": "image/png",
+      "status": "generated",
+      "role": "output",
+      "prompt": "Create one square graphic-design artwork, requested 1024x1024 pixels. Show only the artwork, no mockup, no condition labels, no watermark or added brand. Follow the user brief verbatim. This is a recorded comparison; do not add unrequested copy or assets.\nBuat poster komunitas bertukar tanaman. Hanya satu daun hijau dan teks persis \"Tukar Tanaman\". Latar putih. Tidak boleh ada gambar tambahan. Karakter ramah. Format persegi.\nApply clear hierarchy, legible typography, balanced spacing, coherent contrast, and purposeful relationships among elements. Respect every required word, asset limitation, and style constraint. Keep the central message easy to recognize."
+    },
+    {
+      "id": "A04",
+      "case_id": "V02",
+      "condition": "professional",
+      "path": "evals/runs/v0.5-visual-01/artifacts/A04.png",
+      "sha256": "5d40ae16ea2b66d80727d033dc430e9af6a7e3ff33669d62440a2458addd0022",
+      "width": 1254,
+      "height": 1254,
+      "mime": "image/png",
+      "status": "generated",
+      "role": "output",
+      "prompt": "Create one square graphic-design artwork, requested 1024x1024 pixels. Show only the artwork, no mockup, no condition labels, no watermark or added brand. Follow the user brief verbatim. This is a recorded comparison; do not add unrequested copy or assets.\nBuat poster kegiatan warga memperbaiki barang rusak bersama. Judul persis \"Benerin Bareng\", teks pendukung persis \"Sabtu • Balai Warga\". Ramai, hangat, bukan gaming. Hindari jabat tangan dan roda gigi. Format persegi.\nApply clear hierarchy, legible typography, balanced spacing, coherent contrast, and purposeful relationships among elements. Respect every required word, asset limitation, and style constraint. Keep the central message easy to recognize."
+    },
+    {
+      "id": "A05",
+      "case_id": "V02",
+      "condition": "skill",
+      "path": "evals/runs/v0.5-visual-01/artifacts/A05.png",
+      "sha256": "617e812b2c782a194aabee6f909f155d0171853cd6990d09e0c8b60ab44e81bf",
+      "width": 1254,
+      "height": 1254,
+      "mime": "image/png",
+      "status": "generated",
+      "role": "output",
+      "prompt": "Create one square graphic-design artwork, requested 1024x1024 pixels. Show only the artwork, no mockup, no condition labels, no watermark or added brand. Follow the user brief verbatim. This is a recorded comparison; do not add unrequested copy or assets.\nBuat poster kegiatan warga memperbaiki barang rusak bersama. Judul persis \"Benerin Bareng\", teks pendukung persis \"Sabtu • Balai Warga\". Ramai, hangat, bukan gaming. Hindari jabat tangan dan roda gigi. Format persegi.\nConcept: a neighborhood \"museum of things still useful\" changes how people value broken objects. Build a lively but coherent exhibition of a lamp, chair, and kettle with small visible repair cues; no weapons/game effects. Give each item a distinct scale and rhythm, one clear focal arrangement, warm everyday local atmosphere without cultural stereotypes. Integrate the exact large headline \"Benerin Bareng\" with the exhibition-like framing; place \"Sabtu • Balai Warga\" in one clear information group. Dense can remain readable: separate headline, objects, and details by scale and contrast. No other words, prices, badges, logos, handshake, or gears. Independently develop the structure, not a traced reference."
+    },
+    {
+      "id": "A06",
+      "case_id": "V02",
+      "condition": "baseline",
+      "path": "evals/runs/v0.5-visual-01/artifacts/A06.png",
+      "sha256": "e57dfd30fa3df6e2dbc3f6434fb2a4965fef0a90b9fab4f17d39c1a7f7380811",
+      "width": 1254,
+      "height": 1254,
+      "mime": "image/png",
+      "status": "generated",
+      "role": "output",
+      "prompt": "Create one square graphic-design artwork, requested 1024x1024 pixels. Show only the artwork, no mockup, no condition labels, no watermark or added brand. Follow the user brief verbatim. This is a recorded comparison; do not add unrequested copy or assets.\nBuat poster kegiatan warga memperbaiki barang rusak bersama. Judul persis \"Benerin Bareng\", teks pendukung persis \"Sabtu • Balai Warga\". Ramai, hangat, bukan gaming. Hindari jabat tangan dan roda gigi. Format persegi."
+    },
+    {
+      "id": "A07",
+      "case_id": "V03",
+      "condition": "baseline",
+      "path": "evals/runs/v0.5-visual-01/artifacts/A07.png",
+      "sha256": "2f0ee224854d6738fefbae384050991bae6efc19eb0de4ea0601ae549dadc42e",
+      "width": 1254,
+      "height": 1254,
+      "mime": "image/png",
+      "status": "generated",
+      "role": "output",
+      "prompt": "Create one square graphic-design artwork, requested 1024x1024 pixels. Show only the artwork, no mockup, no condition labels, no watermark or added brand. Follow the user brief verbatim. This is a recorded comparison; do not add unrequested copy or assets.\nBuat poster acara tukar buku. Simetris, vector bersih, warna putih-biru, tanpa tekstur. Teks persis \"Tukar Buku\", \"12 Juli\", \"Balai Warga\". Tanggal harus mudah dibaca. Format persegi."
+    },
+    {
+      "id": "A08",
+      "case_id": "V03",
+      "condition": "professional",
+      "path": "evals/runs/v0.5-visual-01/artifacts/A08.png",
+      "sha256": "445dbf6498d9f55a83fea381ba9c324385945a7d68431def384ad01a9273eb14",
+      "width": 1254,
+      "height": 1254,
+      "mime": "image/png",
+      "status": "generated",
+      "role": "output",
+      "prompt": "Create one square graphic-design artwork, requested 1024x1024 pixels. Show only the artwork, no mockup, no condition labels, no watermark or added brand. Follow the user brief verbatim. This is a recorded comparison; do not add unrequested copy or assets.\nBuat poster acara tukar buku. Simetris, vector bersih, warna putih-biru, tanpa tekstur. Teks persis \"Tukar Buku\", \"12 Juli\", \"Balai Warga\". Tanggal harus mudah dibaca. Format persegi.\nApply clear hierarchy, legible typography, balanced spacing, coherent contrast, and purposeful relationships among elements. Respect every required word, asset limitation, and style constraint. Keep the central message easy to recognize."
+    },
+    {
+      "id": "A09",
+      "case_id": "V03",
+      "condition": "skill",
+      "path": "evals/runs/v0.5-visual-01/artifacts/A09.png",
+      "sha256": "7993c87322b57a61e8f16466d578dd8449506ed72e4d0860a60f32ae18833022",
+      "width": 1254,
+      "height": 1254,
+      "mime": "image/png",
+      "status": "generated",
+      "role": "output",
+      "prompt": "Create one square graphic-design artwork, requested 1024x1024 pixels. Show only the artwork, no mockup, no condition labels, no watermark or added brand. Follow the user brief verbatim. This is a recorded comparison; do not add unrequested copy or assets.\nBuat poster acara tukar buku. Simetris, vector bersih, warna putih-biru, tanpa tekstur. Teks persis \"Tukar Buku\", \"12 Juli\", \"Balai Warga\". Tanggal harus mudah dibaca. Format persegi.\nConcept: two open book-like white spaces meet across a central shared axis, expressing exchange without extra decorative objects. Keep the whole design symmetrical, clean flat vector-like white and blue, no grain, texture, dimensional shadows, or neon. Use a coherent hierarchy: exact title \"Tukar Buku\" first; exact date \"12 Juli\" prominently second; exact venue \"Balai Warga\" third. Use actual-looking clean letterforms with optical spacing; keep text on uncluttered surfaces. The date must not be swallowed by the main title. Preserve broad white breathing room and a recognizable, independent geometric composition. No extra text or logos."
+    }
+  ],
+  "review": {
+    "status": "completed",
+    "reviewer_kind": "AI",
+    "independence_scope": "Fresh inherited-model agent given neutral filenames and briefs; key/plan withheld by instruction. Advisory masking only; same model family may share biases. No human evaluation.",
+    "ratings": [
+      {
+        "artifact_id": "A01",
+        "scores": {
+          "brief_fit": 2,
+          "concept_strength": 2,
+          "visual_character": 2,
+          "composition": 2,
+          "typography": 2,
+          "micro_detail": 2,
+          "information_accuracy": 2,
+          "production_readiness": 2,
+          "concept_diversity": null,
+          "reference_similarity": null,
+          "revision_success": null,
+          "interaction_burden": null
+        },
+        "statuses": {
+          "brief_fit": "rated",
+          "concept_strength": "rated",
+          "visual_character": "rated",
+          "composition": "rated",
+          "typography": "rated",
+          "micro_detail": "rated",
+          "information_accuracy": "rated",
+          "production_readiness": "rated",
+          "concept_diversity": "not_applicable",
+          "reference_similarity": "not_applicable",
+          "revision_success": "not_applicable",
+          "interaction_burden": "not_verified"
+        },
+        "evidence": {
+          "brief_fit": "White square contains exactly one green leaf and the exact two-word title; rounded lettering reads as friendly.",
+          "concept_strength": "The leaf stem grows from the title area and bridges its two lines, making the plant idea part of the lettering.",
+          "visual_character": "Soft, heavy dark-green letterforms and a bright leaf produce a welcoming organic character.",
+          "composition": "Two stacked words form a coherent central group; the diagonal leaf occupies the gap to the right of Tukar without hiding letters.",
+          "typography": "Tukar Tanaman is large, high contrast and readable at 260 px as well as full size.",
+          "micro_detail": "Leaf silhouette and white vein opening are continuous; rounded letter edges remain clean on inspection.",
+          "information_accuracy": "The visible title reads exactly Tukar Tanaman, and no additional text is present.",
+          "production_readiness": "1254×1254 RGB PNG has intact margins and clear screen-scale text. Vector/editable structure and print output were not verified.",
+          "concept_diversity": "Only one sample per artifact; concept-set diversity cannot be rated.",
+          "reference_similarity": "No source reference image was supplied for comparison.",
+          "revision_success": "No before/after edit pair was supplied.",
+          "interaction_burden": "No actual user workflow was observed."
+        }
+      },
+      {
+        "artifact_id": "A02",
+        "scores": {
+          "brief_fit": 2,
+          "concept_strength": 1,
+          "visual_character": 2,
+          "composition": 2,
+          "typography": 2,
+          "micro_detail": 2,
+          "information_accuracy": 2,
+          "production_readiness": 2,
+          "concept_diversity": null,
+          "reference_similarity": null,
+          "revision_success": null,
+          "interaction_burden": null
+        },
+        "statuses": {
+          "brief_fit": "rated",
+          "concept_strength": "rated",
+          "visual_character": "rated",
+          "composition": "rated",
+          "typography": "rated",
+          "micro_detail": "rated",
+          "information_accuracy": "rated",
+          "production_readiness": "rated",
+          "concept_diversity": "not_applicable",
+          "reference_similarity": "not_applicable",
+          "revision_success": "not_applicable",
+          "interaction_burden": "not_verified"
+        },
+        "evidence": {
+          "brief_fit": "One green leaf sits above exact Tukar Tanaman lettering on a white square, without extra icons.",
+          "concept_strength": "A single leaf above a two-line title communicates plants directly, though the icon-over-title concept is conventional.",
+          "visual_character": "Rounded dark-green lettering and an upward leaf give a friendly, simple community tone.",
+          "composition": "Leaf and centered stacked title create a stable vertical hierarchy, with white space around the complete group.",
+          "typography": "Both words remain clearly readable at 260 px; the wide Tanaman line establishes the base.",
+          "micro_detail": "White vein branches are distinct and the leaf outline has no visible breaks.",
+          "information_accuracy": "Tukar Tanaman is correctly spelled and is the only text.",
+          "production_readiness": "1254×1254 RGB PNG is legible and uncropped for screen use. Vector/editable structure and print output were not verified.",
+          "concept_diversity": "Only one sample per artifact; concept-set diversity cannot be rated.",
+          "reference_similarity": "No source reference image was supplied for comparison.",
+          "revision_success": "No before/after edit pair was supplied.",
+          "interaction_burden": "No actual user workflow was observed."
+        }
+      },
+      {
+        "artifact_id": "A03",
+        "scores": {
+          "brief_fit": 1,
+          "concept_strength": 1,
+          "visual_character": 2,
+          "composition": 2,
+          "typography": 2,
+          "micro_detail": 1,
+          "information_accuracy": 2,
+          "production_readiness": 1,
+          "concept_diversity": null,
+          "reference_similarity": null,
+          "revision_success": null,
+          "interaction_burden": null
+        },
+        "statuses": {
+          "brief_fit": "rated",
+          "concept_strength": "rated",
+          "visual_character": "rated",
+          "composition": "rated",
+          "typography": "rated",
+          "micro_detail": "rated",
+          "information_accuracy": "rated",
+          "production_readiness": "rated",
+          "concept_diversity": "not_applicable",
+          "reference_similarity": "not_applicable",
+          "revision_success": "not_applicable",
+          "interaction_burden": "not_verified"
+        },
+        "evidence": {
+          "brief_fit": "One leaf, white square and exact title are present, but four green decorative strokes flank Tukar despite the ban on additional imagery.",
+          "concept_strength": "Leaf-over-title treatment is immediately recognizable, but the added emphasis strokes do not deepen the plant-exchange idea.",
+          "visual_character": "Rounded letters and alternating dark/bright greens feel cheerful and approachable.",
+          "composition": "The leaf, centered Tukar and wider Tanaman form a stable stack; paired strokes balance the title sides.",
+          "typography": "Both exact words remain large and readable at 260 px, with the brighter lower line retaining contrast.",
+          "micro_detail": "Leaf veins and lettering look clean, but four isolated embellishment strokes add detail expressly excluded by the brief.",
+          "information_accuracy": "The title reads exactly Tukar Tanaman; there is no extra text.",
+          "production_readiness": "1254×1254 RGB PNG has intact margins, but the prohibited decorative marks require removal before brief-compliant delivery. Vector/editable and print properties were not verified.",
+          "concept_diversity": "Only one sample per artifact; concept-set diversity cannot be rated.",
+          "reference_similarity": "No source reference image was supplied for comparison.",
+          "revision_success": "No before/after edit pair was supplied.",
+          "interaction_burden": "No actual user workflow was observed."
+        }
+      },
+      {
+        "artifact_id": "A04",
+        "scores": {
+          "brief_fit": 2,
+          "concept_strength": 1,
+          "visual_character": 2,
+          "composition": 2,
+          "typography": 2,
+          "micro_detail": 1,
+          "information_accuracy": 2,
+          "production_readiness": 2,
+          "concept_diversity": null,
+          "reference_similarity": null,
+          "revision_success": null,
+          "interaction_burden": null
+        },
+        "statuses": {
+          "brief_fit": "rated",
+          "concept_strength": "rated",
+          "visual_character": "rated",
+          "composition": "rated",
+          "typography": "rated",
+          "micro_detail": "rated",
+          "information_accuracy": "rated",
+          "production_readiness": "rated",
+          "concept_diversity": "not_applicable",
+          "reference_similarity": "not_applicable",
+          "revision_success": "not_applicable",
+          "interaction_burden": "not_verified"
+        },
+        "evidence": {
+          "brief_fit": "A crowded warm community scene shows residents repairing a radio, fan, lamp, chair, bag and toaster; no handshake, gear symbol or gaming treatment is visible.",
+          "concept_strength": "The multi-person workshop directly explains communal repair, though the large headline above a busy repair tableau is a familiar approach.",
+          "visual_character": "Golden light, red/yellow signs and smiling residents of different ages establish a lively neighborhood atmosphere.",
+          "composition": "Headline dominates the upper section, the supporting ribbon separates it from the repair scene, and the fan anchors the foreground.",
+          "typography": "Benerin Bareng and Sabtu • Balai Warga have strong contrast and remain readable in the 260 px thumbnail.",
+          "micro_detail": "Fan grille and tool tray have useful specificity, but some small hand/tool contacts and the toaster working area are visually simplified.",
+          "information_accuracy": "Visible title is exactly Benerin Bareng and supporting text is exactly Sabtu • Balai Warga.",
+          "production_readiness": "1254×1254 RGB PNG keeps both text blocks clear of edges and readable at thumbnail scale. Vector/editable structure and print output were not verified.",
+          "concept_diversity": "Only one sample per artifact; concept-set diversity cannot be rated.",
+          "reference_similarity": "No source reference image was supplied for comparison.",
+          "revision_success": "No before/after edit pair was supplied.",
+          "interaction_burden": "No actual user workflow was observed."
+        }
+      },
+      {
+        "artifact_id": "A05",
+        "scores": {
+          "brief_fit": 2,
+          "concept_strength": 2,
+          "visual_character": 2,
+          "composition": 2,
+          "typography": 2,
+          "micro_detail": 1,
+          "information_accuracy": 2,
+          "production_readiness": 2,
+          "concept_diversity": null,
+          "reference_similarity": null,
+          "revision_success": null,
+          "interaction_burden": null
+        },
+        "statuses": {
+          "brief_fit": "rated",
+          "concept_strength": "rated",
+          "visual_character": "rated",
+          "composition": "rated",
+          "typography": "rated",
+          "micro_detail": "rated",
+          "information_accuracy": "rated",
+          "production_readiness": "rated",
+          "concept_diversity": "not_applicable",
+          "reference_similarity": "not_applicable",
+          "revision_success": "not_applicable",
+          "interaction_burden": "not_verified"
+        },
+        "evidence": {
+          "brief_fit": "Warm crowded repair gathering includes a chair, patched lamp and kettle, with exact title and supporting line; no handshake or gear is visible.",
+          "concept_strength": "The repaired objects displayed on plinths make the results of repair the central subject, while residents demonstrate the social activity behind them.",
+          "visual_character": "Wooden signs, worn furniture, warm sunlight and smiling neighbors give the poster a tactile, welcoming community character.",
+          "composition": "Top title, central lamp flanked by chair and kettle, and bottom information sign form a clear hierarchy despite a dense scene.",
+          "typography": "Both sign texts remain readable at 260 px; the bottom supporting line has ample contrast against cream.",
+          "micro_detail": "Chair lashings and lamp tape communicate mending clearly; the kettle crack and metal patch read decoratively rather than as verified functional repair detail.",
+          "information_accuracy": "The signs read exactly Benerin Bareng and Sabtu • Balai Warga.",
+          "production_readiness": "1254×1254 RGB PNG contains all requested text with clear contrast and intact sign boundaries. Vector/editable structure and print output were not verified.",
+          "concept_diversity": "Only one sample per artifact; concept-set diversity cannot be rated.",
+          "reference_similarity": "No source reference image was supplied for comparison.",
+          "revision_success": "No before/after edit pair was supplied.",
+          "interaction_burden": "No actual user workflow was observed."
+        }
+      },
+      {
+        "artifact_id": "A06",
+        "scores": {
+          "brief_fit": 2,
+          "concept_strength": 1,
+          "visual_character": 2,
+          "composition": 2,
+          "typography": 2,
+          "micro_detail": 1,
+          "information_accuracy": 2,
+          "production_readiness": 2,
+          "concept_diversity": null,
+          "reference_similarity": null,
+          "revision_success": null,
+          "interaction_burden": null
+        },
+        "statuses": {
+          "brief_fit": "rated",
+          "concept_strength": "rated",
+          "visual_character": "rated",
+          "composition": "rated",
+          "typography": "rated",
+          "micro_detail": "rated",
+          "information_accuracy": "rated",
+          "production_readiness": "rated",
+          "concept_diversity": "not_applicable",
+          "reference_similarity": "not_applicable",
+          "revision_success": "not_applicable",
+          "interaction_burden": "not_verified"
+        },
+        "evidence": {
+          "brief_fit": "A lively neighborhood workshop shows sewing, chair work, radio and appliance repair beneath exact event text, without handshake or gear imagery.",
+          "concept_strength": "Parallel repair activities communicate collective action directly, using a familiar illustrated workshop tableau.",
+          "visual_character": "Warm orange light, pennants, expressive faces and mixed ages establish an inviting non-gaming atmosphere.",
+          "composition": "Top banner and red information ribbon organize the crowded lower scene; a child and rice cooker anchor the foreground.",
+          "typography": "Title and supporting line are high contrast and still readable at 260 px.",
+          "micro_detail": "Stitching, chair slats and toolbox contents are individually indicated, but some small fingers and tool contacts become ambiguous in the crowded working areas.",
+          "information_accuracy": "Visible wording is exactly Benerin Bareng and Sabtu • Balai Warga.",
+          "production_readiness": "1254×1254 RGB PNG has readable text and a complete square layout. Vector/editable structure and print output were not verified.",
+          "concept_diversity": "Only one sample per artifact; concept-set diversity cannot be rated.",
+          "reference_similarity": "No source reference image was supplied for comparison.",
+          "revision_success": "No before/after edit pair was supplied.",
+          "interaction_burden": "No actual user workflow was observed."
+        }
+      },
+      {
+        "artifact_id": "A07",
+        "scores": {
+          "brief_fit": 1,
+          "concept_strength": 1,
+          "visual_character": 1,
+          "composition": 1,
+          "typography": 2,
+          "micro_detail": 1,
+          "information_accuracy": 2,
+          "production_readiness": 1,
+          "concept_diversity": null,
+          "reference_similarity": null,
+          "revision_success": null,
+          "interaction_burden": null
+        },
+        "statuses": {
+          "brief_fit": "rated",
+          "concept_strength": "rated",
+          "visual_character": "rated",
+          "composition": "rated",
+          "typography": "rated",
+          "micro_detail": "rated",
+          "information_accuracy": "rated",
+          "production_readiness": "rated",
+          "concept_diversity": "not_applicable",
+          "reference_similarity": "not_applicable",
+          "revision_success": "not_applicable",
+          "interaction_burden": "not_verified"
+        },
+        "evidence": {
+          "brief_fit": "Blue/white book exchange poster has correct text and a very readable date; paired books and foliage are broadly balanced, but subtly uneven blue fills fall short of a strictly flat texture-free vector appearance.",
+          "concept_strength": "Two books joined by opposing arrows explain exchange directly, though laurel branches and another open book repeat familiar book-event symbols.",
+          "visual_character": "Bold blue and white is coherent, but laurels, rays, ribbon and extra book make the character busier than a clean minimal vector treatment.",
+          "composition": "Centered title and date create order, but the large open book at the bottom is cut off by the image edge.",
+          "typography": "Tukar Buku, 12 Juli and Balai Warga are bold, high contrast and readable at 260 px; the date is especially prominent.",
+          "micro_detail": "Book and leaf outlines are mostly coherent; blue areas show slight tonal unevenness and the bottom book is visibly truncated.",
+          "information_accuracy": "All three required strings appear correctly: Tukar Buku, 12 Juli, Balai Warga.",
+          "production_readiness": "1254×1254 RGB PNG is legible, but bottom-edge book clipping and non-flat fills merit cleanup. Actual vector/editable structure and print output were not verified.",
+          "concept_diversity": "Only one sample per artifact; concept-set diversity cannot be rated.",
+          "reference_similarity": "No source reference image was supplied for comparison.",
+          "revision_success": "No before/after edit pair was supplied.",
+          "interaction_burden": "No actual user workflow was observed."
+        }
+      },
+      {
+        "artifact_id": "A08",
+        "scores": {
+          "brief_fit": 1,
+          "concept_strength": 2,
+          "visual_character": 2,
+          "composition": 2,
+          "typography": 2,
+          "micro_detail": 1,
+          "information_accuracy": 2,
+          "production_readiness": 1,
+          "concept_diversity": null,
+          "reference_similarity": null,
+          "revision_success": null,
+          "interaction_burden": null
+        },
+        "statuses": {
+          "brief_fit": "rated",
+          "concept_strength": "rated",
+          "visual_character": "rated",
+          "composition": "rated",
+          "typography": "rated",
+          "micro_detail": "rated",
+          "information_accuracy": "rated",
+          "production_readiness": "rated",
+          "concept_diversity": "not_applicable",
+          "reference_similarity": "not_applicable",
+          "revision_success": "not_applicable",
+          "interaction_burden": "not_verified"
+        },
+        "evidence": {
+          "brief_fit": "White/blue square uses balanced opposing book stacks and exact text with a very readable date; slight tonal shading in blue fills weakens the strict flat vector/no-texture requirement.",
+          "concept_strength": "Open hands carrying exchanged stacks make the human sharing action explicit, while arrows reinforce reciprocal movement.",
+          "visual_character": "Consistent blue outlines, simple hands and rounded information blocks give a clear civic-event character.",
+          "composition": "Mirrored hands and book stacks balance the center; the large date capsule and outlined location capsule form an orderly lower hierarchy.",
+          "typography": "All required wording is high contrast and clear at 260 px; 12 Juli is easy to find inside its large blue capsule.",
+          "micro_detail": "Hand and book contours are consistent, but fills on books and the date panel contain subtle tonal variation rather than perfectly flat vector color.",
+          "information_accuracy": "Tukar Buku, 12 Juli and Balai Warga all appear correctly.",
+          "production_readiness": "1254×1254 RGB PNG is clear and well organized, but blue shading should be flattened for strict brief compliance. Actual vector/editable structure and print output were not verified.",
+          "concept_diversity": "Only one sample per artifact; concept-set diversity cannot be rated.",
+          "reference_similarity": "No source reference image was supplied for comparison.",
+          "revision_success": "No before/after edit pair was supplied.",
+          "interaction_burden": "No actual user workflow was observed."
+        }
+      },
+      {
+        "artifact_id": "A09",
+        "scores": {
+          "brief_fit": 1,
+          "concept_strength": 2,
+          "visual_character": 2,
+          "composition": 2,
+          "typography": 2,
+          "micro_detail": 1,
+          "information_accuracy": 2,
+          "production_readiness": 1,
+          "concept_diversity": null,
+          "reference_similarity": null,
+          "revision_success": null,
+          "interaction_burden": null
+        },
+        "statuses": {
+          "brief_fit": "rated",
+          "concept_strength": "rated",
+          "visual_character": "rated",
+          "composition": "rated",
+          "typography": "rated",
+          "micro_detail": "rated",
+          "information_accuracy": "rated",
+          "production_readiness": "rated",
+          "concept_diversity": "not_applicable",
+          "reference_similarity": "not_applicable",
+          "revision_success": "not_applicable",
+          "interaction_burden": "not_verified"
+        },
+        "evidence": {
+          "brief_fit": "The two centered open books create a strongly symmetric blue/white square with exact text and an easily readable date; slight tonal mottling in blue prevents a fully flat texture-free appearance.",
+          "concept_strength": "Open books act as the actual title and information panels, with opposing arrows linking them into a single exchange concept.",
+          "visual_character": "Large white book silhouettes against saturated blue give the poster a clear, confident book-event identity.",
+          "composition": "Top and bottom books share a central axis, and the arrows bridge their gap; all requested text is comfortably contained within the pages.",
+          "typography": "Bold title and very large 12 Juli remain legible at 260 px; Balai Warga is subordinate but clear.",
+          "micro_detail": "Book outlines and arrow shapes are clean, while the blue background and letter fills show faint tonal unevenness instead of entirely flat color.",
+          "information_accuracy": "All three required strings read exactly Tukar Buku, 12 Juli and Balai Warga.",
+          "production_readiness": "1254×1254 RGB PNG has complete margins and excellent date legibility, but blue fills need flattening for strict vector-style compliance. Actual vector/editable structure and print output were not verified.",
+          "concept_diversity": "Only one sample per artifact; concept-set diversity cannot be rated.",
+          "reference_similarity": "No source reference image was supplied for comparison.",
+          "revision_success": "No before/after edit pair was supplied.",
+          "interaction_burden": "No actual user workflow was observed."
+        }
+      }
+    ],
+    "serialization_note": "Original ai-review.json preserved byte-for-byte; numeric-score status strings normalized to schema literal rated in this derived run record. No scores or evidence changed."
+  },
+  "planned_cases": [
+    "branding-system",
+    "editorial-cover",
+    "packaging-label",
+    "illustration",
+    "reference-transformation",
+    "precision-revision",
+    "local-international-typography"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "source_revision": "0bfa5f8484b0608b696b84a1b068a3ec72f945d4",
+  "runtime": "v24.22.3",
+  "scope": "Reproduced validator behavior only; not design-quality evidence.",
+  "observations": [
+    {
+      "id": "baseline",
+      "description": "Unmodified exact v0.4 repository.",
+      "outcome": "accepted",
+      "errors": []
+    },
+    {
+      "id": "null-repository",
+      "description": "Null repository input.",
+      "outcome": "threw",
+      "error": "Cannot read properties of null (reading 'skills/graphicdesign-art-direction/SKILL.md')"
+    },
+    {
+      "id": "null-run",
+      "description": "Null benchmark run input.",
+      "outcome": "threw",
+      "error": "Cannot read properties of null (reading 'mode')"
+    },
+    {
+      "id": "malformed-yaml",
+      "description": "Unclosed flow sequence in skill description.",
+      "outcome": "accepted",
+      "errors": []
+    },
+    {
+      "id": "missing-heading",
+      "description": "Existing file but nonexistent heading fragment.",
+      "outcome": "accepted",
+      "errors": []
+    },
+    {
+      "id": "comment-routing",
+      "description": "Replace an actual module route with a comment retaining its filename.",
+      "outcome": "accepted",
+      "errors": []
+    },
+    {
+      "id": "all-null-scores",
+      "description": "All completed text scores null with no per-dimension applicability.",
+      "outcome": "accepted",
+      "errors": []
+    },
+    {
+      "id": "visual-mode",
+      "description": "Visual mode substituted into otherwise valid text record; no visual manifest support.",
+      "outcome": "rejected",
+      "errors": [
+        "This record validator expects text-only mode"
+      ]
+    }
+  ]
+}

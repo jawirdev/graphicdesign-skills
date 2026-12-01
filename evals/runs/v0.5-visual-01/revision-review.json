@@ -1,0 +1,60 @@
+{
+  "artifact_id": "R01",
+  "source_artifact_id": "A09",
+  "diagnostic_type": "separate_revision_pair",
+  "score_scale": "0=fails, 1=mixed, 2=strong",
+  "scores": {
+    "revision_success": 2,
+    "information_accuracy": 2,
+    "visible_preservation": 2,
+    "pixel_identity": null
+  },
+  "statuses": {
+    "revision_success": "evaluated",
+    "information_accuracy": "evaluated",
+    "visible_preservation": "evaluated",
+    "pixel_identity": "not_required"
+  },
+  "evidence": {
+    "revision_success": "Date visibly changes from 12 Juli to 13 Juli; title Tukar Buku and location Balai Warga remain correctly spelled.",
+    "information_accuracy": "R01 visibly reads Tukar Buku, 13 Juli, Balai Warga.",
+    "visible_preservation": "Two large white open-book panels, central opposing white arrows, saturated blue palette, centered text hierarchy and heavy sans lettering remain closely aligned with A09 at native display scale.",
+    "pixel_identity": "Not pixel-identical: an unregistered same-size RGB comparison finds changed pixels across the full canvas, including subtle changes outside the date. This does not contradict close perceptual preservation."
+  },
+  "inspection": {
+    "paths": [
+      "evals/runs/v0.5-visual-01/artifacts/A09.png",
+      "evals/runs/v0.5-visual-01/artifacts/R01.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "scale": "Both individually viewed at native 1254\u00d71254; A09 also viewed at 260\u00d7260 in original masked review.",
+    "pixel_comparison": {
+      "method": "Direct per-channel absolute difference; same canvas dimensions, no registration.",
+      "changed_pixel_fraction": 0.9127302997235004,
+      "mean_absolute_channel_difference_0_to_255": 2.538658430184494,
+      "changed_pixel_bbox_xyxy": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "outside_approx_digit_box_xyxy": [
+        390,
+        790,
+        570,
+        1010
+      ],
+      "outside_digit_box_changed_pixel_fraction": 0.9129450015525965,
+      "outside_digit_box_mean_absolute_channel_difference_0_to_255": 1.9879297582733388
+    }
+  },
+  "limitations": [
+    "AI-only visual diagnosis, not a human review or statistically independent evaluation.",
+    "Separate diagnostic; does not alter or add cases to the original masked nine-artifact comparison.",
+    "No editable/vector structure, print reproduction, or actual user workflow verified.",
+    "Pixel difference measures include tiny tonal changes and are not a perceptual similarity score."
+  ]
+}

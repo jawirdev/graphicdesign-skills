@@ -2,7 +2,7 @@
 
 Skills untuk membantu AI membuat gambar dan desain grafis dengan konsep yang punya alasan, keputusan visual yang sesuai brief, serta hasil yang diperiksa sebelum diserahkan.
 
-Versi v0.4: **Graphicdesign Art Direction**, berkembang sebagai AI Creative Director & Graphic Design Intelligence. Prinsipnya: **Simple Input. Deep Creative Thinking. Exceptional Output.** Pembaruan ini mengoperasionalkan brief sederhana, pemecah creative block, penemuan arah yang relevan, serta audit orisinalitas sebelum dan sesudah generasi. Kualitas tetap harus dibuktikan lewat hasil dan evaluasi.
+Versi v0.5: **Graphicdesign Art Direction**, berkembang sebagai AI Creative Director & Graphic Design Intelligence. **Simple Input. Deep Creative Thinking. Exceptional Output. Concept Before Aesthetics. Learn, Don't Copy. Intentional Design, Not Artificial Perfection. Evidence Over Promises.** Tahap ini menambah pengujian gambar aktual dan keandalan evaluasi sambil mempertahankan fondasi v0.4.
 
 ## Cara kerja
 
@@ -31,7 +31,7 @@ Instruksi inti berbahasa Inggris untuk portabilitas; jawaban mengikuti bahasa pe
 - Tren terbaru memerlukan sumber terkini. Tanpa browsing, status tren disebut belum diverifikasi.
 - Ketelitian satu piksel memerlukan resolusi asli dan alat inspeksi yang sesuai. Prompt saja tidak menjaminnya.
 - Sebagian alat langsung menampilkan gambar saat selesai; audit setelah render tidak menjamin gambar belum pernah terlihat pengguna.
-- Versi awal belum membuktikan peningkatan kualitas gambar melalui benchmark; uji hasil visual dan penilaian desainer masih diperlukan.
+- Pilot visual awal mencakup tiga brief × tiga kondisi, dengan hasil negatif dan setara tetap disimpan. Ini perbandingan strategi prompt yang disusun operator, belum membuktikan peningkatan kualitas umum atau efektivitas instalasi skill. Penilaian desainer manusia masih diperlukan.
 
 ## Isi
 
@@ -67,6 +67,8 @@ Audit membedakan prinsip umum, ekspresi khas, kemiripan hasil, etika, dan dasar 
 
 ## Evaluasi dan pemeliharaan
 
-[Protokol benchmark](evals/BENCHMARK.md) membandingkan baseline dan skill dengan brief serta kondisi yang sebanding. [Hasil aktual](evals/RESULTS.md) membedakan uji teks, inspeksi gambar, dan pengujian yang belum dijalankan. Modul validator murni JavaScript tersedia di [evals/validate.mjs](evals/validate.mjs); ia memeriksa struktur dan integritas catatan, bukan mutu artistik.
+[Protokol benchmark](evals/BENCHMARK.md) membandingkan baseline, arahan profesional singkat, dan arahan yang diinformasikan skill. [Hasil aktual](evals/RESULTS.md) memisahkan uji teks, gambar, revisi, dan pengujian yang belum dijalankan. [Validator lokal](evals/VALIDATION.md) memeriksa YAML, tautan termasuk heading, routing modul, catatan evaluasi, serta checksum/dimensi/MIME artefak; ia tidak menilai mutu artistik atau menentukan plagiarisme.
+
+Untuk pemeriksaan repository, gunakan Node.js 22 atau lebih baru: jalankan `npm ci`, lalu `npm run check`. Dependensi ini hanya untuk pemeliharaan; penggunaan instruksi desain tidak memerlukan Node. Lihat [panduan penggunaan dan matriks kemampuan](INSTALLATION.md) serta [kontribusi](CONTRIBUTING.md). Workflow GitHub Actions disediakan; status eksekusi jarak jauh dicatat terpisah dari tes lokal.
 
 Lihat [roadmap](ROADMAP.md), [changelog](CHANGELOG.md), [arsitektur](ARCHITECTURE.md), dan [status hak/lisensi](RIGHTS.md). Belum ada lisensi penggunaan ulang repository yang dipilih; publik di GitHub tidak sama dengan berlisensi open source.

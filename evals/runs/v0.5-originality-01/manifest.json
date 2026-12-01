@@ -1,0 +1,27 @@
+{
+  "id": "v0.5-originality-01",
+  "type": "controlled-geometric-diagram-probe",
+  "source_rights": "Original project-authored synthetic relationship diagrams; no third-party artwork.",
+  "purpose": "Test whether manual structural audit distinguishes cosmetic recoloring from a changed relational structure; not an image-generation condition or plagiarism detector.",
+  "artifacts": [
+    {
+      "path": "restructured.png",
+      "sha256": "01c7f862b77224dc1d707f5ef284d1d38a3085c2a74f09b8ab6db6ea486ba055",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "source.png",
+      "sha256": "3701e72a5aaa58928bf3a6c6faffbde59ac4523b595f8c98c4010df7dde5c46f",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "cosmetic.png",
+      "sha256": "d6379e0fa3d69d1efd0c80a0cb4a5c2952e03d81bc9c386c699699df35846eac",
+      "width": 600,
+      "height": 600
+    }
+  ],
+  "review_status": "completed-ai-only"
+}

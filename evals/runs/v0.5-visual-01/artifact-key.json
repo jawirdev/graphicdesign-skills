@@ -1,0 +1,92 @@
+[
+  {
+    "id": "A01",
+    "case_id": "V01",
+    "condition": "skill",
+    "path": "artifacts/A01.png",
+    "sha256": "408b093a87b5235afe2efb4f4aed819341c82a2f6d6d498d285b4542076bbe86",
+    "width": 1254,
+    "height": 1254,
+    "mime": "image/png"
+  },
+  {
+    "id": "A02",
+    "case_id": "V01",
+    "condition": "baseline",
+    "path": "artifacts/A02.png",
+    "sha256": "93b13d2c4542a5b8171563f6a3dd6fdfe0c482b5f8c58fbf89c25edf4fd7998e",
+    "width": 1254,
+    "height": 1254,
+    "mime": "image/png"
+  },
+  {
+    "id": "A03",
+    "case_id": "V01",
+    "condition": "professional",
+    "path": "artifacts/A03.png",
+    "sha256": "c93c7e7a9de714099da84cef0c418f6f45ad327a1126839987353910c8e005f2",
+    "width": 1254,
+    "height": 1254,
+    "mime": "image/png"
+  },
+  {
+    "id": "A04",
+    "case_id": "V02",
+    "condition": "professional",
+    "path": "artifacts/A04.png",
+    "sha256": "5d40ae16ea2b66d80727d033dc430e9af6a7e3ff33669d62440a2458addd0022",
+    "width": 1254,
+    "height": 1254,
+    "mime": "image/png"
+  },
+  {
+    "id": "A05",
+    "case_id": "V02",
+    "condition": "skill",
+    "path": "artifacts/A05.png",
+    "sha256": "617e812b2c782a194aabee6f909f155d0171853cd6990d09e0c8b60ab44e81bf",
+    "width": 1254,
+    "height": 1254,
+    "mime": "image/png"
+  },
+  {
+    "id": "A06",
+    "case_id": "V02",
+    "condition": "baseline",
+    "path": "artifacts/A06.png",
+    "sha256": "e57dfd30fa3df6e2dbc3f6434fb2a4965fef0a90b9fab4f17d39c1a7f7380811",
+    "width": 1254,
+    "height": 1254,
+    "mime": "image/png"
+  },
+  {
+    "id": "A07",
+    "case_id": "V03",
+    "condition": "baseline",
+    "path": "artifacts/A07.png",
+    "sha256": "2f0ee224854d6738fefbae384050991bae6efc19eb0de4ea0601ae549dadc42e",
+    "width": 1254,
+    "height": 1254,
+    "mime": "image/png"
+  },
+  {
+    "id": "A08",
+    "case_id": "V03",
+    "condition": "professional",
+    "path": "artifacts/A08.png",
+    "sha256": "445dbf6498d9f55a83fea381ba9c324385945a7d68431def384ad01a9273eb14",
+    "width": 1254,
+    "height": 1254,
+    "mime": "image/png"
+  },
+  {
+    "id": "A09",
+    "case_id": "V03",
+    "condition": "skill",
+    "path": "artifacts/A09.png",
+    "sha256": "7993c87322b57a61e8f16466d578dd8449506ed72e4d0860a60f32ae18833022",
+    "width": 1254,
+    "height": 1254,
+    "mime": "image/png"
+  }
+]
